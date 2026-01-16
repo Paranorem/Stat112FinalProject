@@ -1,0 +1,1256 @@
+country,city,region,cuisine,price_category,reservation_policy,michelin_stars,years_in_operation,avg_meal_price_usd,customer_rating,review_count,sustainability_score,overall_score
+mexico,tulum,north america,italian,$$,recommended,1.0,31.0,30.31,4.16,6008.0,74.8,79.07
+germany,frankfurt,europe,seafood,$$$$,required,2.0,25.502004811547714,104.77761217948718,4.33,1450.0,76.3,79.83
+germany,frankfurt,europe,mediterranean,$$,required,0.0,23.0,45.27,3.98,3371.0,68.9,69.97
+mexico,tulum,north america,seafood,$$,walk-in,1.0,18.0,43.76,3.92,1332.0,63.7,75.15
+denmark,copenhagen,europe,spanish,$$$,required,2.0,29.0,182.35,4.27,2634.1032826261007,83.5,85.28
+france,paris,europe,italian,$$,recommended,0.0,17.0,68.0,3.74,252.0,72.2,59.92
+united arab emirates,abu dhabi,asia,cantonese,$$$,required,1.0,31.0,123.61,4.59,5635.0,74.5,79.02
+denmark,aarhus,europe,contemporary,$$$,required,1.0,31.0,163.3,4.54,5337.0,72.9,72.31
+france,marseille,europe,mediterranean,$$$,walk-in,2.0,42.0,168.02,4.55,1070.0,72.5,78.7
+denmark,copenhagen,europe,modern european,$$$,required,0.0,43.0,141.81,3.96,3766.0,84.2,71.71
+united states,miami,north america,seafood,$$$,walk-in,2.0,15.0,179.23,4.82,1404.0,70.2,83.91
+turkey,istanbul,europe,contemporary,$$$,recommended,3.0,24.0,112.24,5.0,3905.0,89.6,75.47697042366107
+germany,cologne,europe,seafood,$$,walk-in,1.0,14.0,56.52,4.47,1810.0,66.1,86.1
+brazil,rio de janeiro,south america,steakhouse,$$$$,recommended,2.0,31.0,218.23,4.29,1395.0,82.7,88.95
+germany,hamburg,europe,fusion,$$$$,recommended,3.0,33.0,104.77761217948718,5.0,3080.0,71.4,89.18
+canada,calgary,north america,fusion,$$$,required,1.0,27.0,128.6,4.34,2634.1032826261007,82.2,80.14
+spain,bilbao,europe,steakhouse,$,walk-in,0.0,17.0,24.44,3.99,756.0,78.4,72.17
+new zealand,wellington,oceania,seafood,$$$$,recommended,0.0,21.0,104.77761217948718,4.24,2566.0,60.2,76.69
+united arab emirates,abu dhabi,asia,japanese,$$,walk-in,2.0,18.0,62.33,4.29,708.0,76.4,80.74
+united states,austin,north america,seafood,$$$,recommended,1.0,17.0,159.12,4.27,1637.0,63.1,78.83
+canada,calgary,north america,italian,$$$$,required,2.0,20.0,104.77761217948718,4.58,3557.0,87.9,76.41
+brazil,são paulo,south america,steakhouse,$$,recommended,0.0,29.0,42.76,3.94,2403.0,63.2,65.28
+spain,bilbao,europe,spanish,$,walk-in,1.0,25.0,23.99,4.16,2869.0,73.9,75.5
+france,nice,europe,steakhouse,$$$,required,0.0,18.0,136.55,3.57,2634.1032826261007,80.7,58.22
+canada,vancouver,north america,contemporary,$$$,recommended,0.0,10.0,160.01,3.67,1365.0,57.1,65.79
+france,nice,europe,contemporary,$$,required,1.0,13.0,69.84,4.1,1606.0,63.9,72.57
+united kingdom,london,europe,seafood,$$,required,2.0,15.0,80.47,4.29,4915.0,74.0,75.1
+united kingdom,edinburgh,europe,seafood,$$,required,0.0,38.0,59.87,3.81,2634.1032826261007,81.5,68.59
+united states,austin,north america,contemporary,$$,walk-in,1.0,42.0,86.13,4.57,610.0,54.7,75.86
+turkey,istanbul,europe,italian,$$,recommended,0.0,30.0,40.86,3.76,602.0,84.0,68.59
+united kingdom,london,europe,modern european,$$,recommended,0.0,29.0,62.06,4.33,1160.0,82.8,74.43
+sweden,malmö,europe,seafood,$$,recommended,1.0,39.0,70.37,4.4,1120.0,74.0,79.37
+france,bordeaux,europe,steakhouse,$$,walk-in,2.0,27.0,77.42,4.74,676.0,70.5,76.7
+netherlands,utrecht,europe,french,$$,recommended,0.0,30.0,55.79,3.73,1498.0,72.2,72.24
+united states,miami,north america,french,$$$,required,0.0,25.502004811547714,130.94,4.03,2634.1032826261007,82.8,70.02
+netherlands,the hague,europe,steakhouse,$$,recommended,1.0,16.0,75.44,4.24,1026.0,66.2,74.53
+australia,melbourne,oceania,contemporary,$$$,recommended,2.0,10.0,174.31,4.43,1141.0,65.8,85.72
+argentina,mendoza,south america,contemporary,$$,walk-in,1.0,27.0,41.93,3.98,897.0,62.0,74.04
+argentina,buenos aires,south america,brazilian,$$$,walk-in,1.0,42.0,99.77,4.26,3793.0,78.2,78.9
+morocco,casablanca,africa,seafood,$$$,walk-in,3.0,9.0,97.94,4.46,2456.0,70.2,81.0
+spain,bilbao,europe,french,$$$,walk-in,1.0,39.0,163.27,4.42,899.0,77.8,76.25
+canada,calgary,north america,french,$$$,required,2.0,32.0,158.32,4.26,2498.0,81.7,79.93
+turkey,ankara,europe,mediterranean,$$,required,1.0,12.0,31.91,4.63,954.0,76.5,83.79
+canada,vancouver,north america,french,$$$$,walk-in,3.0,28.0,104.77761217948718,4.46,2931.0,65.5,82.65
+united states,new york,north america,chinese,$$,recommended,1.0,16.0,79.06,4.09,5111.0,66.5,67.52
+france,nice,europe,french,$$,recommended,1.0,36.0,72.12,3.96,2235.0,82.6,83.05
+south korea,busan,asia,chinese,$,recommended,0.0,17.0,17.92,3.97,1736.0,64.1,67.75
+spain,barcelona,europe,nordic,$$,recommended,1.0,19.0,62.75,4.29,1115.0,72.9,83.39
+china,shenzhen,asia,seafood,$$,walk-in,0.0,25.502004811547714,41.45,3.63,3244.0,76.9,72.02
+united states,san francisco,north america,mexican,$$$,recommended,2.0,24.0,182.15,4.6,2336.0,69.8,78.97
+australia,sydney,oceania,contemporary,$$$$,required,1.0,27.0,239.55,4.46,2634.1032826261007,78.6,78.12
+india,goa,asia,korean,$$$,walk-in,2.0,29.0,73.97,3.83,217.0,68.5,75.78
+japan,kyoto,asia,cantonese,$$$,recommended,1.0,48.0,180.52,4.8,3376.0,62.5,82.07
+united kingdom,manchester,europe,contemporary,$$,recommended,0.0,23.0,55.75,3.95,5250.0,56.5,71.56
+germany,cologne,europe,spanish,$$$$,required,2.0,33.0,104.77761217948718,4.98,2634.1032826261007,81.1,89.97
+south korea,busan,asia,japanese,$,recommended,0.0,35.0,27.04,3.87,3585.0,82.6,67.0
+spain,barcelona,europe,italian,$$,recommended,2.0,39.0,61.2,4.38,1341.0,78.5,75.22
+australia,brisbane,oceania,contemporary,$,recommended,1.0,10.0,29.67,4.36,2544.0,85.5,78.08
+japan,tokyo,asia,japanese,$$$$,required,0.0,18.0,278.52,4.24,1261.0,63.9,67.81
+australia,sydney,oceania,fusion,$$$,walk-in,3.0,18.0,179.95,4.73,2029.0,67.2,89.12
+brazil,brasília,south america,argentinian,$$,recommended,0.0,33.0,37.54,3.9,686.0,59.0,66.86
+united kingdom,manchester,europe,spanish,$,recommended,0.0,21.0,30.67,3.84,1064.0,80.6,65.56
+italy,florence,europe,nordic,$$,walk-in,2.0,20.0,54.9,4.36,1440.0,85.5,79.69
+egypt,alexandria,africa,contemporary,$$$$,walk-in,0.0,19.0,136.53,4.04,1497.0,72.1,66.44
+germany,berlin,europe,spanish,$$,required,0.0,25.0,56.21,3.64,2634.1032826261007,62.4,68.44
+peru,lima,south america,seafood,$$$,walk-in,3.0,17.0,102.2,4.79,2844.0,64.2,79.44
+turkey,bodrum,europe,spanish,$$,required,1.0,22.0,39.64,4.57,1425.0,64.1,80.77
+denmark,copenhagen,europe,nordic,$$,required,0.0,26.0,56.29,3.91,3536.0,84.1,78.94
+united states,san francisco,north america,steakhouse,$$,walk-in,0.0,25.0,58.55,4.37,1440.0,54.8,76.98
+morocco,marrakesh,africa,turkish,$$$,required,2.0,28.0,70.16,4.55,3202.0,75.2,82.65
+turkey,istanbul,europe,modern european,$$$$,walk-in,3.0,21.0,217.28,4.77,2257.0,73.2,79.93
+united arab emirates,abu dhabi,asia,japanese,$$$,recommended,1.0,25.0,111.83,4.69,4568.0,74.0,79.98
+germany,frankfurt,europe,mediterranean,$$$,required,0.0,48.0,120.96,4.65,2634.1032826261007,69.4,71.82
+united kingdom,london,europe,nordic,$$,recommended,1.0,30.0,80.55,4.03,2661.0,87.6,78.28
+france,lyon,europe,french,$$,recommended,1.0,28.0,58.39,4.27,1125.0,62.4,83.46
+morocco,casablanca,africa,contemporary,$,recommended,2.0,13.0,17.68,3.92,2031.0,83.9,74.26
+sweden,malmö,europe,nordic,$,walk-in,0.0,30.0,27.18,4.13,1358.0,58.6,68.38
+japan,kyoto,asia,japanese,$$$,recommended,1.0,39.0,136.35,4.11,1232.0,85.9,83.67
+singapore,singapore,asia,japanese,$$,walk-in,0.0,19.0,66.94,3.92,3879.0,47.8,68.69
+egypt,alexandria,africa,seafood,$,walk-in,0.0,17.0,15.0,3.87,405.0,62.7,71.76
+united kingdom,edinburgh,europe,spanish,$,walk-in,0.0,39.0,24.65,4.22,248.0,78.1,76.94
+brazil,brasília,south america,argentinian,$$,required,1.0,19.0,46.89,4.57,2549.0,72.37128285027661,75.84
+canada,montreal,north america,italian,$$$,recommended,1.0,23.0,147.49,4.24,5877.0,67.5,78.14
+greece,athens,europe,steakhouse,$$$,walk-in,1.0,22.0,86.05,4.48,1860.0,64.8,74.15
+india,delhi,asia,contemporary,$$,walk-in,1.0,23.0,32.64,4.16,1871.0,73.8,73.86
+germany,berlin,europe,steakhouse,$,recommended,1.0,19.0,32.15,3.97,4331.0,85.4,74.99
+united states,new york,north america,steakhouse,$$,required,2.0,30.0,76.36,4.62,4737.0,60.9,84.06
+france,paris,europe,fusion,$,recommended,0.0,40.0,24.13,4.23,1193.0,70.9,74.18
+netherlands,amsterdam,europe,mediterranean,$$,required,1.0,17.0,63.78,3.84,3169.0,67.4,71.04
+japan,kyoto,asia,cantonese,$$,recommended,0.0,12.0,56.76,4.02,3957.0,68.9,64.6
+italy,milan,europe,italian,$$$,required,1.0,40.0,136.87,4.04,2634.1032826261007,84.1,76.64
+united states,seattle,north america,mexican,$$,recommended,0.0,37.0,69.15,3.86,2916.0,63.9,66.98
+morocco,marrakesh,africa,contemporary,$$,recommended,2.0,9.0,46.36,4.46,4218.0,85.8,83.63
+germany,hamburg,europe,modern european,$$$$,walk-in,3.0,53.0,104.77761217948718,4.54,1393.0,65.3,93.19
+turkey,ankara,europe,steakhouse,$,walk-in,1.0,22.0,19.62,4.32,738.0,87.8,78.34
+greece,santorini,europe,mediterranean,$$$,recommended,2.0,25.502004811547714,124.27,4.89,1099.0,64.0,81.59
+brazil,rio de janeiro,south america,brazilian,$,walk-in,0.0,19.0,18.63,3.91,554.0,75.3,71.05
+france,bordeaux,europe,french,$$,walk-in,1.0,22.0,61.39,4.61,2937.0,92.0,80.42
+south africa,johannesburg,africa,seafood,$,required,0.0,28.0,24.47,4.32,4401.0,64.4,73.94
+australia,melbourne,oceania,modern european,$,required,0.0,46.0,29.21,3.67,6437.0,60.0,74.58
+netherlands,rotterdam,europe,fusion,$,recommended,0.0,42.0,28.44,3.81,1937.0,66.4,70.26
+sweden,gothenburg,europe,italian,$$$,walk-in,3.0,27.0,187.36,4.211734612310152,636.0,82.9,83.35
+france,marseille,europe,spanish,$$$,recommended,0.0,29.0,114.53,3.59,819.0,76.8,70.16
+italy,milan,europe,mediterranean,$$,required,0.0,27.0,69.04,3.55,3379.0,82.9,61.02
+chile,santiago,south america,peruvian,$$$,required,1.0,24.0,127.33,4.52,3438.0,75.5,84.92
+argentina,mendoza,south america,argentinian,$,required,0.9951923076923077,15.0,15.0,3.85,2634.1032826261007,70.8,60.57
+netherlands,amsterdam,europe,fusion,$$,recommended,0.0,39.0,59.39,3.72,2884.0,67.3,64.81
+turkey,ankara,europe,french,$$$,walk-in,3.0,26.0,92.85,4.64,831.0,68.0,75.89
+united states,miami,north america,contemporary,$,walk-in,0.0,46.0,34.14,3.93,3138.0,71.8,64.41
+greece,thessaloniki,europe,spanish,$$$,walk-in,0.0,25.502004811547714,111.16,4.25,1264.0,86.2,73.52
+united states,austin,north america,steakhouse,$$$$,walk-in,2.0,21.0,104.77761217948718,4.23,654.0,89.3,82.84
+india,mumbai,asia,japanese,$$$,walk-in,0.0,14.0,54.49,3.89,1250.0,73.0,68.89
+egypt,alexandria,africa,mediterranean,$$,walk-in,0.0,9.0,28.68,4.17,760.0,73.1,75.87
+morocco,casablanca,africa,seafood,$$$,recommended,0.0,21.0,54.05,3.93,2634.1032826261007,63.4,72.28
+sweden,malmö,europe,fusion,$,recommended,2.0,37.0,27.68,4.36,1420.0,65.1,83.82
+china,shanghai,asia,cantonese,$$$$,recommended,2.0,13.0,104.77761217948718,4.33,2182.0,59.0,83.92
+germany,berlin,europe,modern european,$$$,recommended,1.0,22.0,142.79,3.8,1540.0,74.9,74.06
+new zealand,auckland,oceania,vegetarian/vegan,$$$,recommended,2.0,33.0,114.74,4.34,2451.0,79.0,76.76
+france,bordeaux,europe,spanish,$$,required,0.0,18.0,63.91,4.13,830.0,57.2,70.62
+china,shanghai,asia,thai,$$$,walk-in,2.0,26.0,105.96,4.8,2524.0,83.7,79.64
+denmark,copenhagen,europe,contemporary,$,recommended,0.0,18.0,24.47,3.83,1715.0,68.8,60.44
+united states,new york,north america,mexican,$,walk-in,0.0,9.0,29.86,4.24,1619.0,75.8,67.02
+new zealand,auckland,oceania,seafood,$,recommended,0.0,16.0,27.17,4.21,2266.0,79.7,70.31
+united kingdom,london,europe,italian,$$$,recommended,2.0,36.0,170.44,4.58,2151.0,68.8,83.83
+china,beijing,asia,japanese,$$$,required,3.0,10.0,117.75,4.7,4128.0,86.2,89.89
+united arab emirates,abu dhabi,asia,chinese,$,recommended,0.0,28.0,24.92,4.26,1015.0,65.9,73.64
+italy,naples,europe,fusion,$$,required,0.0,20.0,85.41660736665845,4.03,3220.0,71.9,61.19
+italy,turin,europe,steakhouse,$$,recommended,0.0,47.0,57.57,4.32,3098.0,65.5,79.58
+argentina,buenos aires,south america,contemporary,$$$,recommended,3.0,32.0,98.26,4.6,3478.0,70.7,83.97
+france,shanghai,asia,japanese,$,required,0.0,29.0,19.1,3.98,5427.0,65.9,66.69
+mexico,guadalajara,europe,fusion,$$$,recommended,2.0,30.0,83.28,4.43,2173.0,63.4,76.36
+chile,santiago,south america,peruvian,$$$$,walk-in,1.0,26.0,232.9,4.25,971.0,69.4,80.89
+south korea,busan,asia,korean,$$,walk-in,1.0,24.787125990910667,63.23,4.15,1565.0,65.9,72.75
+india,bengaluru,asia,japanese,$$$,required,1.0,29.0,74.99,4.47,1576.0,88.6,81.49
+south africa,johannesburg,africa,middle eastern,$,recommended,1.0,17.0,18.69,4.1,1509.0,75.2,71.26
+turkey,buenos aires,europe,mediterranean,$$$$,walk-in,2.0,29.0,226.62,5.0,701.0,89.3,87.8
+mexico,tulum,north america,contemporary,$$,recommended,1.0,11.0,38.76,4.34,3346.0,70.6,75.53
+singapore,buenos aires,asia,japanese,$,required,2.0,13.0,32.78,4.16,2431.0,93.2,82.36
+japan,osaka,asia,contemporary,$$$,recommended,2.0,17.0,175.02,4.87,1064.0,73.7,81.75
+france,bordeaux,europe,modern european,$$$$,recommended,2.0,16.0,104.77761217948718,4.72,1128.0,79.0,84.98
+united states,chicago,north america,vegetarian/vegan,$$$,recommended,3.0,19.0,152.98,4.88,906.0,68.3,80.84
+china,shanghai,asia,seafood,$$,recommended,0.0,13.0,42.16,4.11,1122.0,71.4,75.42943318247082
+italy,naples,europe,nordic,$$,recommended,1.0,19.0,59.51,4.65,1333.0,79.7,86.65
+united states,san francisco,north america,italian,$,required,0.0,16.0,29.09,3.61,5980.0,64.1,58.87
+united kingdom,bristol,europe,steakhouse,$$$,walk-in,1.0,15.0,139.83,4.23,1415.0,78.7,72.53
+mexico,mexico city,north america,italian,$$$,required,2.0,47.0,100.02,4.09,2965.0,83.8,84.28
+australia,perth,oceania,contemporary,$$,walk-in,0.0,14.0,59.64,4.33,734.0,57.6,73.37
+turkey,ankara,europe,contemporary,$$$,recommended,3.0,17.0,104.09,4.72,2119.0,55.9,84.68
+india,delhi,asia,contemporary,$$,walk-in,3.0,18.0,37.11,4.67,1276.0,76.8,81.89
+canada,toronto,north america,seafood,$,recommended,0.0,36.0,25.01,3.84,5692.0,73.1,67.01
+australia,perth,europe,fusion,$$$,recommended,2.0,21.0,198.43,3.92,929.0,62.3,79.69
+canada,montreal,north america,french,$$,required,1.0,10.0,73.85,4.47,5892.0,67.2,78.36
+morocco,marrakesh,africa,seafood,$$$,recommended,1.0,14.0,84.12,4.43,1799.0,59.3,74.15
+united states,new york,north america,seafood,$$,walk-in,0.0,15.0,56.88,4.14,1762.0,75.0,76.41
+italy,florence,europe,spanish,$$$,walk-in,2.0,19.0,149.31,4.33,1656.0,84.0,78.76
+south africa,johannesburg,africa,contemporary,$$,walk-in,1.0,12.0,46.71,4.44,3488.0,63.6,72.17
+denmark,aarhus,europe,spanish,$$,recommended,0.0,45.0,68.76,3.84,2379.0,83.6,70.92
+france,paris,europe,fusion,$$$,walk-in,3.0,19.0,188.8,4.98,504.0,86.6,86.18
+morocco,marrakesh,europe,middle eastern,$$$,walk-in,1.0,9.0,76.28,3.63,1610.0,78.0,70.18
+turkey,bodrum,europe,modern european,$$$,recommended,2.0,24.0,92.04,4.4,857.0,72.37128285027661,77.88
+mexico,monterrey,north america,seafood,$$$,required,0.0,21.0,62.1,4.05,3846.0,59.8,68.67
+united kingdom,bristol,europe,spanish,$$,recommended,1.0,21.0,72.49,4.58,2344.0,79.9,80.47
+japan,tokyo,asia,seafood,$,recommended,0.0,40.0,27.1,3.95,3082.0,74.8,65.07
+spain,seville,europe,steakhouse,$$,recommended,2.0,15.0,71.86,4.28,2013.0,71.9,84.78
+france,bordeaux,europe,contemporary,$$$,recommended,2.0,22.0,155.71,4.47,1562.0,73.0,78.73
+united states,san francisco,north america,chinese,$,recommended,0.0,15.0,24.93,3.74,1376.0,59.7,69.37
+spain,barcelona,europe,contemporary,$$$$,recommended,2.0,16.0,281.06,4.71,1402.0,70.7,88.31
+canada,montreal,north america,mexican,$$,walk-in,1.0,21.0,77.48,4.4,454.0,74.1,72.49
+china,guangzhou,asia,contemporary,$,recommended,0.0,12.0,21.67,3.61,1182.0,68.7,64.96
+new zealand,wellington,oceania,contemporary,$$$,recommended,3.0,24.787125990910667,185.19,4.67,936.0,86.9,86.53
+argentina,buenos aires,south america,steakhouse,$$,recommended,2.0,13.0,54.49,4.34,2043.0,52.5,73.67
+united states,austin,north america,fusion,$$,required,2.0,28.0,93.51,4.26,5152.0,65.1,81.53
+united states,seattle,north america,italian,$$,recommended,0.0,10.0,61.61,3.95,5136.0,62.4,59.01
+spain,barcelona,europe,french,$$$,required,0.0,31.0,102.2,4.11,1188.0,73.5,80.12
+turkey,istanbul,europe,french,$$$,recommended,1.0,34.0,87.19,4.07,2863.0,62.6,78.84
+south africa,johannesburg,africa,mediterranean,$$$,required,2.0,13.0,115.69,4.51,1247.0,73.9,79.35
+greece,thessaloniki,europe,modern european,$$,recommended,1.0,28.0,65.49,4.0,4512.0,79.9,75.08
+turkey,bodrum,europe,modern european,$$,walk-in,1.0,34.0,44.15,4.62,1949.0,66.4,82.41
+spain,bilbao,europe,seafood,$,walk-in,0.0,51.0,20.61,3.4,2284.4848458430474,62.4,62.0
+china,beijing,asia,thai,$$$,recommended,1.0,25.0,102.74,4.64,1139.0,60.8,80.9
+netherlands,amsterdam,europe,italian,$$,recommended,1.0,27.0,75.72,3.68,715.0,88.9,67.24
+denmark,copenhagen,europe,italian,$$,walk-in,0.0,22.0,67.11,3.96,1798.0,75.7,70.05
+india,delhi,asia,japanese,$$$,recommended,1.0,24.0,51.97,4.47,3137.0,54.3,73.59
+italy,rome,europe,italian,$$,walk-in,3.0,38.0,70.31,4.36,2964.0,91.8,77.8
+australia,perth,oceania,vegetarian/vegan,$$$,walk-in,1.0,34.0,166.34,4.57,945.0,83.5,76.55
+italy,naples,europe,seafood,$$,walk-in,1.0,43.0,55.29,4.07,960.0,80.3,79.29
+italy,rome,europe,mediterranean,$$,walk-in,2.0,31.0,62.64,4.12,605.0,68.0,75.28
+france,bordeaux,europe,steakhouse,$$$$,walk-in,2.0,25.0,104.77761217948718,4.211734612310152,1152.0,70.6,86.96
+japan,sapporo,asia,contemporary,$$$,walk-in,1.0,18.0,178.52,4.76,1055.0,79.8,73.03
+canada,toronto,north america,fusion,$$$$,recommended,3.0,25.0,104.77761217948718,4.8,1648.0,75.8,82.73
+canada,montreal,north america,mexican,$$$,required,2.0,42.0,143.59,4.44,2072.0,71.7,79.6
+italy,milan,europe,steakhouse,$$,recommended,0.0,42.0,49.79,4.03,2151.0,70.8,69.47
+sweden,stockholm,europe,steakhouse,$,recommended,0.0,38.0,31.56,3.86,1523.0,79.4,67.18
+south korea,seoul,asia,contemporary,$$$,required,0.0,22.0,106.82,3.66,3550.0,77.5,69.4
+canada,vancouver,north america,french,$$,required,0.0,23.0,71.14,3.64,6144.0,80.0,63.28
+argentina,buenos aires,south america,steakhouse,$$$$,walk-in,2.0,24.0,182.68,4.59,1198.0,72.6,88.61
+germany,munich,europe,contemporary,$$$,walk-in,1.0,54.0,154.46,4.15,484.0,77.7,78.69
+france,paris,europe,spanish,$$$,recommended,0.0,28.0,138.74,4.21,5546.0,86.9,70.2
+mexico,buenos aires,north america,steakhouse,$$,required,0.0,16.0,36.88,3.48,3580.0,66.0,63.72
+brazil,rio de janeiro,south america,peruvian,$$$,required,3.0,11.0,127.41,4.21,3249.0,75.0,79.82
+france,nice,europe,spanish,$$$,recommended,0.0,14.0,110.7,4.03,2143.0,56.5,64.46
+france,marseille,europe,spanish,$$,recommended,1.0,20.0,55.27,4.24,713.0,61.4,74.4
+australia,melbourne,oceania,modern european,$$$$,recommended,3.0,12.0,104.77761217948718,4.35,681.0,63.6,83.85
+australia,brisbane,oceania,modern european,$$$,required,0.0,11.0,125.61,4.07,2963.0,61.3,71.52
+india,mumbai,asia,cantonese,$,recommended,0.0,18.0,15.0,4.24,552.0,60.9,68.67
+united states,new york,north america,fusion,$,recommended,0.0,33.0,36.4,4.32,1060.0,59.8,64.26
+turkey,izmir,europe,italian,$$,walk-in,1.0,19.0,41.01,4.39,1732.0,88.3,76.22
+south korea,seoul,asia,japanese,$$,recommended,1.0,32.0,50.94,3.95,1237.0,61.8,70.25
+australia,sydney,oceania,fusion,$$$,recommended,2.0,11.0,165.28,4.47,2211.0,63.3,78.22
+france,bordeaux,europe,contemporary,$$$$,walk-in,3.0,23.0,104.77761217948718,4.66,900.0,80.7,79.34
+thailand,phuket,asia,japanese,$$$,walk-in,2.0,17.0,99.24,5.0,4660.0,57.6,85.61
+new zealand,auckland,oceania,modern european,$,recommended,0.0,31.0,28.03,4.06,3884.0,61.3,76.12
+united states,seattle,north america,chinese,$$$,recommended,1.0,46.0,137.75,4.37,2284.4848458430474,74.9,72.62
+new zealand,wellington,oceania,contemporary,$$$,recommended,1.0,27.0,135.52,4.12,3315.0,77.5,68.81
+germany,frankfurt,europe,seafood,$,recommended,1.0,38.0,27.62,4.15,668.0,70.1,75.2
+united arab emirates,dubai,asia,fusion,$$$$,walk-in,3.0,31.0,104.77761217948718,4.43,2065.0,61.1,84.02
+south africa,cape town,africa,seafood,$$,recommended,1.0,42.0,38.85,4.24,2469.0,64.5,75.12
+china,guangzhou,asia,seafood,$$$,recommended,0.0,22.0,90.11,3.9,2634.1032826261007,65.0,76.51
+turkey,istanbul,europe,spanish,$$$,required,2.0,34.0,65.84,4.45,2795.0,71.5,82.41
+egypt,cairo,africa,middle eastern,$$$,recommended,2.0,13.0,69.0,4.53,3379.0,51.9,89.54
+india,bengaluru,asia,seafood,$$$,walk-in,3.0,32.0,93.21,4.93,1068.0,78.9,93.62
+south korea,busan,asia,seafood,$$$,walk-in,2.0,28.0,136.99,4.38,2534.0,73.2,72.81
+united kingdom,london,europe,fusion,$$,recommended,0.0,28.0,63.98,3.95,1888.0,55.6,66.52
+south africa,johannesburg,africa,middle eastern,$$$$,recommended,3.0,18.0,254.66,4.44,1061.0,71.9,84.11
+mexico,mexico city,north america,french,$$,walk-in,1.0,27.0,48.42,4.33,1286.0,80.4,75.21
+france,johannesburg,africa,middle eastern,$$$,recommended,1.0,32.0,97.85,4.04,3185.0,82.3,71.62
+italy,naples,europe,steakhouse,$,recommended,0.0,23.0,26.35,4.17,2135.0,89.0,73.11
+mexico,monterrey,north america,vegetarian/vegan,$$,recommended,1.0,21.0,41.94,4.12,6182.0,84.4,80.12
+netherlands,the hague,europe,modern european,$$$,required,1.0,22.0,149.91,4.47,3730.0,72.2,75.02
+france,nice,europe,italian,$$,walk-in,1.0,20.0,55.18,4.16,757.0,60.4,73.42
+japan,tokyo,asia,chinese,$$$$,recommended,1.0,16.0,104.77761217948718,4.18,1148.0,70.3,78.27
+australia,brisbane,oceania,seafood,$$,required,2.0,22.0,62.56,4.54,5306.0,74.0,91.54
+netherlands,amsterdam,europe,steakhouse,$$,recommended,1.0,24.0,52.3,4.06,4753.0,64.1,72.5
+canada,calgary,north america,mexican,$$$$,walk-in,2.0,19.0,269.18,4.52,2116.0,57.2,80.22
+south africa,johannesburg,africa,mediterranean,$$,recommended,0.0,12.0,36.02,3.95,1862.0,63.2,75.32
+canada,montreal,north america,french,$$,required,2.0,23.0,57.31,4.02,2111.0,62.9,73.8
+mexico,mexico city,north america,contemporary,$$,recommended,0.0,22.0,31.42,3.75,1115.0,88.1,72.65
+france,paris,europe,steakhouse,$$,required,2.0,15.0,71.96,4.37,1488.0,59.7,77.71
+united states,chicago,north america,french,$$$$,recommended,2.0,17.0,104.77761217948718,4.14,1334.0,66.3,75.19
+china,shenzhen,asia,fusion,$$$,recommended,1.0,19.0,98.96,4.5,2069.0,82.8,79.91
+united kingdom,glasgow,europe,contemporary,$$,recommended,2.0,40.0,76.74,4.61,2154.0,85.2,76.19
+spain,barcelona,europe,contemporary,$$,walk-in,1.0,32.0,63.27,3.98,971.0,68.4,72.8
+mexico,tulum,north america,french,$$$,recommended,1.0,15.0,114.61,4.24,3832.0,65.9,70.92
+chile,santiago,south america,fusion,$,walk-in,0.0,25.0,22.2,4.04,2189.0,61.7,70.37
+australia,melbourne,oceania,contemporary,$$$,recommended,0.0,13.0,135.42,3.78,2634.1032826261007,75.4,68.55
+france,lyon,europe,spanish,$$$$,recommended,0.0,14.0,104.77761217948718,4.07,1126.0,63.3,68.15
+argentina,mendoza,south america,argentinian,$,walk-in,0.0,18.0,15.0,4.25,942.0,55.6,76.04
+canada,montreal,north america,chinese,$$,walk-in,0.0,25.0,68.64,3.63,425.0,59.7,61.54
+peru,lima,south america,steakhouse,$$$,required,3.0,20.0,100.74,4.91,1644.0,81.2,86.99
+singapore,singapore,asia,cantonese,$$,required,0.0,16.0,76.74,3.91,2634.1032826261007,67.3,68.36
+germany,hamburg,europe,nordic,$$$$,recommended,3.0,22.0,284.41,4.27,2634.1032826261007,60.4,83.92
+netherlands,amsterdam,europe,modern european,$,walk-in,2.0,28.0,29.2,4.47,2481.0,73.0,75.52
+brazil,rio de janeiro,south america,argentinian,$$$,walk-in,0.0,19.0,93.66,4.06,1324.0,67.1,68.95
+china,guangzhou,asia,japanese,$$$,required,2.0,14.0,120.96,4.24,3063.0,86.0,70.24
+italy,milan,europe,nordic,$$$,walk-in,0.0,15.0,118.58,3.96,266.0,84.7,62.5
+china,shanghai,asia,chinese,$,recommended,0.0,14.0,20.98,3.37,1998.0,81.4,71.87
+canada,vancouver,north america,contemporary,$$,required,0.0,15.0,53.63,4.25,5415.0,78.2,73.19
+chile,santiago,south america,contemporary,$$,recommended,0.0,35.0,55.1,4.05,1337.0,72.37128285027661,64.74
+greece,santorini,europe,seafood,$$,walk-in,0.0,14.0,58.36,3.79,451.0,78.2,67.12
+italy,milan,europe,spanish,$$$,walk-in,3.0,20.0,137.55,4.86,677.0,83.2,88.84
+spain,barcelona,europe,spanish,$$$,required,2.0,13.0,145.52,4.36,3642.0,69.0,75.07
+netherlands,utrecht,europe,italian,$,walk-in,1.0,16.0,31.12,4.1,455.0,67.6,78.46
+united kingdom,london,europe,nordic,$$,recommended,0.0,19.0,68.3,4.34,2410.0,87.5,75.33
+united kingdom,manchester,europe,spanish,$,recommended,1.0,27.0,29.78,3.86,6451.0,63.1,71.39
+denmark,copenhagen,europe,nordic,$,walk-in,0.0,17.0,34.74,3.76,663.0,65.5,59.99
+united states,miami,north america,mexican,$$$$,required,3.0,11.0,104.77761217948718,4.5,1410.0,76.2,84.27
+china,shenzhen,asia,seafood,$$,required,2.0,26.0,61.76,4.67,3803.0,76.9,83.04
+china,guangzhou,asia,contemporary,$$,walk-in,0.0,11.0,46.41,3.59,573.0,82.5,66.37
+france,paris,europe,seafood,$$$$,walk-in,1.0,22.0,104.77761217948718,4.35,772.0,81.4,73.7
+germany,munich,europe,fusion,$$,walk-in,0.0,33.0,56.46,4.06,1126.0,79.4,68.49
+netherlands,the hague,europe,italian,$$,recommended,0.0,32.0,61.47,3.91,400.0,68.1,68.64
+united kingdom,edinburgh,europe,spanish,$$$$,required,3.0,29.0,104.77761217948718,4.96,1515.0,79.3,92.58
+spain,seville,europe,french,$,walk-in,1.0,22.0,24.61,4.38,908.0,56.3,66.36
+egypt,cairo,africa,seafood,$,walk-in,0.0,35.0,15.0,4.06,1235.0,65.7,68.31
+turkey,izmir,europe,spanish,$$,recommended,0.0,26.0,38.66,4.34,6354.0,64.5,74.67
+mexico,guadalajara,north america,seafood,$,recommended,1.0,26.0,18.95,4.64,4280.0,85.3,81.59
+spain,madrid,europe,contemporary,$$,walk-in,0.0,25.0,66.13,4.16,387.0,79.1,70.27
+south africa,johannesburg,africa,turkish,$$,required,0.0,19.0,39.1,3.8,5788.0,69.5,69.05
+japan,tokyo,asia,contemporary,$$,required,0.0,13.0,48.32,3.93,3291.0,75.0,65.62
+south korea,seoul,asia,japanese,$$$,required,1.0,12.0,117.88,4.17,3131.0,74.9,78.97
+south korea,busan,asia,japanese,$$,required,2.0,44.0,60.25,4.11,4941.0,61.2,74.93
+france,marseille,europe,steakhouse,$$,recommended,0.0,16.0,60.91,3.72,742.0,69.6,71.74
+italy,naples,europe,spanish,$,walk-in,0.0,45.0,25.86,3.56,1658.0,65.3,73.17
+new zealand,wellington,oceania,seafood,$,required,0.0,7.0,25.64,3.83,2634.1032826261007,89.3,73.45
+canada,vancouver,north america,fusion,$$,walk-in,0.0,30.0,53.11,4.14,574.0,75.5,78.91
+germany,frankfurt,europe,nordic,$$$,required,3.0,26.0,185.84,4.5,1631.0,82.1,88.0
+morocco,marrakesh,africa,fusion,$$,recommended,0.0,16.0,31.35,3.85,3509.0,61.9,69.78
+brazil,são paulo,south america,contemporary,$$$,walk-in,1.0,33.0,103.86,4.27,2204.0,74.7,82.72
+netherlands,rotterdam,europe,mediterranean,$$,recommended,1.0,30.0,64.88,3.71,1586.0,78.4,69.13
+thailand,phuket,asia,contemporary,$$,walk-in,1.0,28.0,39.8,4.33,456.0,71.9,86.54
+argentina,buenos aires,south america,brazilian,$$$$,recommended,2.0,36.0,230.18,4.61,2343.0,72.37128285027661,76.77
+united states,seattle,north america,french,$$$,required,0.0,27.0,141.7,3.94,1536.0,62.6,67.47
+greece,athens,europe,spanish,$,walk-in,1.0,22.0,24.42,4.18,374.0,66.9,80.49
+netherlands,amsterdam,europe,italian,$$,walk-in,1.0,27.0,75.74,3.96,1364.0,85.7,71.38
+south korea,busan,asia,contemporary,$$$,walk-in,2.0,9.0,174.34,4.7,1012.0,89.9,84.3
+morocco,casablanca,africa,turkish,$$$$,recommended,1.0,22.0,184.4,4.97,1641.0,85.7,87.7
+canada,calgary,north america,steakhouse,$$,required,0.0,35.0,69.33,3.75,2634.1032826261007,71.0,64.97
+germany,berlin,europe,nordic,$$,walk-in,0.0,33.0,65.47,4.0,1337.0,70.8,67.15
+canada,toronto,north america,chinese,$$,walk-in,0.0,33.0,71.13,4.22,1098.0,66.9,70.07
+turkey,bodrum,europe,french,$$$$,walk-in,3.0,35.0,232.25,4.75,504.0,68.4,91.14
+denmark,copenhagen,europe,seafood,$$,walk-in,0.0,22.0,52.09,3.66,1727.0,90.5,69.12
+chile,valparaíso,south america,steakhouse,$$$,required,1.0,46.0,105.98,4.15,1764.0,67.3,72.16
+germany,cologne,europe,modern european,$$$$,required,0.0,27.0,221.38,4.29,2835.0,71.6,78.98
+japan,tokyo,asia,japanese,$$$$,required,2.0,27.0,104.77761217948718,4.36,2152.0,73.4,77.68
+france,marseille,europe,spanish,$$$$,required,1.0,13.0,269.94,4.87,1173.0,71.6,73.95
+peru,cusco,south america,fusion,$$$$,recommended,2.0,12.0,171.89,5.0,994.0,66.3,80.46
+united kingdom,bristol,europe,spanish,$$$,recommended,1.0,32.0,162.26,4.21,2228.0,58.6,77.05
+egypt,alexandria,africa,seafood,$$$$,walk-in,3.0,30.0,211.67,4.39,781.0,81.9,81.24
+united states,austin,north america,contemporary,$$$,walk-in,1.0,15.0,134.07,4.47,1113.0,54.8,78.56
+spain,madrid,europe,seafood,$$$,required,1.0,40.0,103.89,4.18,3503.0,74.6,77.49
+turkey,ankara,europe,spanish,$$,recommended,0.0,14.0,36.46,3.8,748.0,68.7,67.3
+united kingdom,bristol,europe,contemporary,$$,recommended,1.0,39.0,75.7,4.04,4086.0,62.1,70.99
+germany,hamburg,europe,mediterranean,$$,recommended,1.0,29.0,59.26,4.51,2361.0,75.7,79.65
+united states,new york,north america,french,$$,walk-in,2.0,19.0,74.34,4.94,1048.0,71.8,88.32
+denmark,copenhagen,europe,french,$,recommended,0.0,26.0,32.77,3.79,2147.0,79.1,71.29
+france,rio de janeiro,south america,fusion,$$$,required,1.0,30.0,98.03,4.26,1688.0,83.5,72.18
+united states,austin,north america,mexican,$$$,walk-in,2.0,41.0,159.62,4.48,2475.0,55.2,76.81
+australia,brisbane,oceania,contemporary,$$,recommended,0.0,23.0,56.99,4.02,5748.0,78.6,71.6
+netherlands,rotterdam,europe,nordic,$$$$,walk-in,3.0,23.0,104.77761217948718,4.86,2235.0,58.4,79.28
+spain,madrid,europe,nordic,$$$,required,2.0,25.0,100.36,4.55,2544.0,71.7,79.83
+united kingdom,glasgow,europe,fusion,$$,walk-in,1.0,34.0,85.6,4.11,5738.0,78.6,79.72
+turkey,ankara,europe,nordic,$$$,walk-in,3.0,33.0,112.27,4.91,1242.0,74.3,82.72
+france,marseille,europe,steakhouse,$$$$,required,2.0,23.0,104.77761217948718,4.47,4434.0,69.0,87.82
+south korea,seoul,asia,thai,$$,walk-in,0.0,28.0,60.46,4.41,1061.0,94.9,82.11
+turkey,istanbul,europe,nordic,$$$,walk-in,3.0,25.0,106.17,4.51,3490.0,69.0,91.2
+mexico,guadalajara,north america,contemporary,$$,recommended,1.0,25.0,38.22,4.15,2038.0,90.0,79.33
+sweden,malmö,europe,spanish,$$$$,required,2.0,34.0,104.77761217948718,4.4,2634.1032826261007,49.5,75.44
+turkey,bodrum,europe,contemporary,$$$$,recommended,0.0,16.0,125.92,4.04,1897.0,72.4,69.1
+japan,osaka,asia,seafood,$,recommended,0.0,16.0,24.97,3.94,6023.0,85.8,67.98
+china,guangzhou,asia,chinese,$$$,recommended,1.0,24.787125990910667,88.2,4.46,356.0,75.7,76.75
+denmark,copenhagen,europe,italian,$$$,required,1.0,18.0,198.14,4.1,2946.0,81.5,78.49
+italy,florence,europe,contemporary,$,walk-in,2.0,42.0,29.33,4.35,1232.0,74.4,79.38
+south africa,johannesburg,africa,middle eastern,$$$,recommended,2.0,18.0,79.06,4.77,878.0,70.3,81.95
+argentina,buenos aires,south america,peruvian,$$,walk-in,0.0,43.0,45.04,3.44,459.0,52.9,73.01
+brazil,brasília,south america,steakhouse,$$,walk-in,0.0,12.0,40.35,4.45,430.0,62.0,77.77
+spain,madrid,europe,seafood,$$,recommended,1.0,20.0,62.0,4.19,5910.0,80.5,79.5
+france,nice,europe,fusion,$$,walk-in,0.0,26.0,73.58,4.48,1816.0,84.2,72.64
+south africa,cape town,africa,seafood,$$,walk-in,1.0,23.0,41.98,4.49,666.0,61.3,79.55
+peru,cusco,south america,peruvian,$,walk-in,1.0,24.0,22.55,4.05,390.0,56.4,74.23
+greece,thessaloniki,europe,contemporary,$$,walk-in,1.0,19.0,43.01,4.24,456.0,75.3,73.25
+united states,san francisco,north america,contemporary,$$,required,1.0,32.0,69.15,4.3,4736.0,66.2,77.47
+spain,bilbao,europe,seafood,$$$,required,1.0,14.0,140.77,4.26,2212.0,62.9,80.77
+australia,perth,oceania,fusion,$,walk-in,0.0,12.0,24.61,3.94,904.0,90.1,73.73
+china,guangzhou,asia,chinese,$$$,required,0.0,11.0,99.96,3.68,6132.0,64.0,74.12
+italy,florence,europe,contemporary,$$,walk-in,2.0,44.0,59.9,4.11,539.0,68.6,73.02
+turkey,ankara,europe,spanish,$$,required,0.0,17.0,34.85,3.64,2926.0,95.4,81.64
+peru,lima,south america,fusion,$$,recommended,1.0,26.0,46.0,3.99,917.0,70.4,75.14
+singapore,singapore,asia,japanese,$$$,walk-in,0.0,24.0,159.16,3.47,920.0,73.5,58.74
+denmark,copenhagen,europe,spanish,$$$$,recommended,0.0,29.0,104.77761217948718,4.25,1262.0,51.9,74.91
+canada,montreal,north america,vegetarian/vegan,$$$,recommended,2.0,22.0,146.12,4.4,2239.0,58.4,78.36
+australia,melbourne,oceania,seafood,$$,recommended,0.0,17.0,60.05,3.96,2294.0,72.8,62.67
+denmark,copenhagen,europe,italian,$$,recommended,1.0,29.0,68.29,4.35,639.0,71.8,84.77
+south korea,busan,asia,thai,$$$,walk-in,0.0,12.0,111.74,4.64,3240.0,85.4,80.34
+italy,florence,europe,fusion,$$$$,recommended,2.0,19.0,104.77761217948718,4.4,1035.0,89.3,80.2
+japan,osaka,asia,japanese,$$,recommended,0.0,40.0,64.47,3.89,5602.0,71.8,69.19
+canada,calgary,north america,mexican,$,recommended,0.0,11.0,29.19,3.85,2564.0,61.9,79.07
+germany,berlin,europe,modern european,$$$$,recommended,3.0,25.0,104.77761217948718,4.77,1292.0,58.4,79.37
+peru,lima,south america,fusion,$$$,recommended,1.0,25.0,88.29,3.88,6373.0,73.5,70.63
+peru,cusco,south america,peruvian,$$,recommended,0.0,9.0,43.06,4.01,1188.0,45.6,69.18
+new zealand,wellington,oceania,seafood,$$,recommended,1.0,10.0,58.88,4.67,1118.0,70.7,82.28
+chile,valparaíso,south america,argentinian,$$,recommended,0.0,26.0,20.86,3.55,2230.0,76.1,70.09
+canada,montreal,north america,contemporary,$$$,recommended,0.0,30.0,102.58,3.88,5278.0,59.9,72.27
+france,lyon,europe,seafood,$,walk-in,0.0,28.0,25.67,3.85,1115.0,77.3,70.77
+sweden,malmö,europe,seafood,$$$,recommended,1.0,33.0,108.97,4.17,1123.0,86.2,81.33
+france,paris,europe,fusion,$$$,recommended,1.0,18.0,121.3,3.64,2915.0,88.2,71.91
+united states,chicago,north america,vegetarian/vegan,$$$$,recommended,1.0,11.0,104.77761217948718,4.4,5519.0,61.6,72.23
+canada,toronto,north america,contemporary,$$,recommended,0.0,49.0,38.77,3.8,2446.0,69.4,65.63
+china,shanghai,asia,seafood,$$$$,walk-in,3.0,42.0,260.62,5.0,1060.0,59.5,86.5
+india,delhi,asia,japanese,$,required,0.0,39.0,15.76,4.06,2997.0,75.0,73.72
+brazil,são paulo,south america,argentinian,$$$,walk-in,0.0,16.0,99.29,3.8,3567.0,71.9,67.78
+thailand,phuket,asia,japanese,$$$,required,1.0,25.0,67.63,4.69,4234.0,84.1,83.85
+india,bengaluru,asia,thai,$,required,0.0,10.0,15.0,3.98,2536.0,77.9,69.19
+sweden,malmö,europe,modern european,$$,recommended,0.0,28.0,63.68,3.61,807.0,64.9,74.55
+greece,athens,europe,fusion,$$,recommended,0.0,53.0,43.46,3.68,2634.1032826261007,73.0,71.45
+france,marseille,europe,french,$$,recommended,1.0,45.0,65.02,4.37,2711.0,80.0,75.44
+france,marseille,europe,french,$$$$,required,1.0,32.0,104.77761217948718,4.35,2464.0,79.8,67.45
+united states,austin,north america,contemporary,$$$$,recommended,2.0,33.0,104.77761217948718,4.22,1062.0,60.4,73.58
+turkey,bodrum,europe,french,$$$,walk-in,0.0,13.0,69.64,4.19,591.0,69.5,67.68
+france,lyon,europe,steakhouse,$,recommended,1.0,21.0,28.92,4.3,1211.0,71.0,75.13
+thailand,bangkok,asia,cantonese,$$$,required,0.0,19.0,66.5,4.13,2753.0,76.9,70.6
+denmark,copenhagen,europe,italian,$,required,0.0,29.0,36.59,3.88,2229.0,83.0,72.23
+turkey,izmir,europe,steakhouse,$$,walk-in,1.0,39.0,34.96,4.11,652.0,61.2,72.1
+italy,florence,europe,mediterranean,$$,required,0.0,40.0,50.27,3.47,5754.0,63.0,63.69
+denmark,aarhus,europe,italian,$$,walk-in,0.0,23.0,57.81,4.14,278.0,76.2,74.04
+netherlands,utrecht,europe,seafood,$$,recommended,0.0,24.0,58.81,3.95,391.0,64.1,71.24
+argentina,buenos aires,south america,contemporary,$,recommended,0.0,42.0,15.0,4.15,2884.0,76.3,72.55
+united arab emirates,abu dhabi,asia,cantonese,$,recommended,1.0,14.0,24.35,4.18,1601.0,64.1,63.09
+china,guangzhou,asia,japanese,$$$,recommended,1.0,36.0,94.19,4.35,3770.0,94.2,78.64
+italy,milan,europe,modern european,$$$,recommended,2.0,11.0,165.87,4.38,949.0,65.8,81.52
+brazil,rio de janeiro,south america,brazilian,$,walk-in,0.0,20.0,15.0,3.8,781.0,59.8,77.7
+australia,sydney,oceania,contemporary,$,walk-in,0.0,9.0,30.58,4.4,2077.0,76.7,72.58
+morocco,casablanca,africa,middle eastern,$$$,recommended,1.0,17.0,60.38,4.13,337.0,68.9,71.39
+spain,bilbao,europe,fusion,$$,recommended,1.0,21.0,85.41660736665845,3.91,6011.0,63.4,76.82
+argentina,mendoza,south america,fusion,$$$,recommended,1.0,13.0,95.09,4.21,1632.0,71.2,73.27
+turkey,bodrum,europe,spanish,$$,recommended,1.0,14.0,43.32,4.45,2284.4848458430474,77.3,72.77
+brazil,são paulo,south america,contemporary,$$,walk-in,1.0,17.0,40.61,4.59,833.0,68.4,83.87
+spain,bilbao,europe,nordic,$$$$,walk-in,3.0,16.0,104.77761217948718,4.67,3543.0,85.3,86.71
+united arab emirates,dubai,asia,japanese,$$,recommended,1.0,28.0,47.69,4.36,1437.0,53.3,76.44
+netherlands,the hague,europe,mediterranean,$$$$,required,3.0,18.0,104.77761217948718,4.7,3796.0,75.6,86.31
+greece,santorini,europe,modern european,$$$,required,2.0,21.0,149.18,4.04,4891.0,77.2,72.59
+chile,santiago,south america,steakhouse,$$$,recommended,1.0,19.0,94.35,4.12,2556.0,55.8,67.55
+netherlands,the hague,europe,modern european,$$$,walk-in,0.0,25.0,144.11,3.94,1741.0,83.0,68.81
+thailand,phuket,asia,chinese,$$,walk-in,0.0,12.0,37.6,3.59,259.0,77.0,69.89
+new zealand,wellington,oceania,contemporary,$$$$,walk-in,3.0,20.0,104.77761217948718,5.0,713.0,72.3,79.36
+spain,bilbao,europe,seafood,$$$,recommended,0.0,24.0,126.57,4.1,1557.0,80.3,73.01
+india,bengaluru,asia,japanese,$,recommended,0.0,23.0,15.0,4.02,2020.0,74.8,67.43
+morocco,casablanca,africa,turkish,$$,recommended,0.0,14.0,32.98,3.88,2211.0,65.5,64.29
+new zealand,auckland,oceania,modern european,$$,required,2.0,11.0,77.61,4.21,2082.0,74.3,78.08
+argentina,mendoza,south america,argentinian,$$$,recommended,2.0,26.0,87.45,4.76,742.0,72.8,76.66
+mexico,guadalajara,north america,steakhouse,$,walk-in,0.0,26.0,18.32,3.79,635.0,64.8,71.39
+china,shanghai,asia,thai,$$$,recommended,1.0,27.0,120.87,4.28,873.0,67.6,78.36
+united kingdom,edinburgh,europe,nordic,$$,walk-in,2.0,18.0,68.18,4.66,1795.0,72.7,85.27
+canada,montreal,north america,mexican,$$$$,required,3.0,14.0,104.77761217948718,4.35,2431.0,81.9,87.0
+peru,cusco,south america,fusion,$,required,0.0,16.0,20.19,4.14,3385.0,62.9,65.81
+argentina,buenos aires,south america,brazilian,$,recommended,1.0,30.0,20.19,4.55,1678.0,73.1,90.92
+sweden,gothenburg,europe,italian,$$,recommended,0.0,39.0,62.25,3.85,1161.0,74.5,67.42
+italy,rome,europe,mediterranean,$$$,recommended,1.0,17.0,129.06,4.32,2193.0,76.2,77.99
+greece,athens,europe,seafood,$$$,recommended,2.0,22.0,105.43,4.38,2021.0,73.6,71.24
+argentina,buenos aires,south america,seafood,$$$$,recommended,1.0,23.0,196.54,4.51,526.0,80.0,83.1
+united kingdom,bristol,europe,contemporary,$$,walk-in,1.0,17.0,74.68,4.17,1018.0,65.4,74.78
+united kingdom,glasgow,europe,steakhouse,$$$$,walk-in,1.0,20.0,104.77761217948718,4.54,1033.0,73.6,76.86
+brazil,rio de janeiro,south america,brazilian,$$$,required,0.0,15.0,98.32,4.34,4468.0,79.4,75.05
+germany,berlin,europe,nordic,$$,walk-in,0.0,25.0,55.7,4.31,3690.0,65.5,68.46
+france,nice,europe,spanish,$$$,walk-in,1.0,22.0,155.13,3.78,770.0,69.7,72.24
+china,shenzhen,asia,japanese,$$,recommended,0.0,18.0,44.71,3.81,1476.0,70.0,66.64
+united kingdom,glasgow,europe,italian,$$$,walk-in,0.0,21.0,139.14,3.58,3167.0,59.2,62.57
+new zealand,auckland,oceania,vegetarian/vegan,$$$,walk-in,1.0,7.0,133.13,3.77,888.0,70.4,75.92
+united states,chicago,north america,steakhouse,$$,recommended,0.0,13.0,68.22,3.75,1981.0,51.7,69.33
+new zealand,wellington,oceania,modern european,$$$$,required,2.0,17.0,104.77761217948718,4.58,1060.0,66.0,81.36
+turkey,ankara,europe,seafood,$,required,0.0,24.0,15.0,4.18,2809.0,80.7,74.2
+france,marseille,europe,spanish,$$$$,walk-in,3.0,20.0,104.77761217948718,4.53,1621.0,82.8,88.97
+france,nice,europe,modern european,$$,recommended,1.0,23.0,64.91,4.54,2797.0,81.2,74.72
+brazil,são paulo,south america,argentinian,$$$,required,2.0,17.0,115.28,4.5,2911.0,73.5,82.51
+chile,valparaíso,south america,argentinian,$$$,recommended,1.0,10.0,150.75,4.24,2634.1032826261007,69.3,66.69
+japan,sapporo,asia,cantonese,$,walk-in,0.0,14.0,31.98,4.13,682.0,73.0,74.55
+italy,rome,europe,modern european,$$$,required,3.0,31.0,153.26,4.7,923.0,95.4,82.96
+south africa,johannesburg,africa,seafood,$,walk-in,0.0,33.0,17.67,4.48,400.0,63.7,73.39
+argentina,mendoza,south america,contemporary,$$$,recommended,1.0,14.0,81.11,4.26,1099.0,88.8,77.75
+mexico,guadalajara,north america,french,$$,walk-in,0.0,30.0,44.55,3.86,1729.0,73.8,70.39
+morocco,marrakesh,africa,turkish,$$$,required,1.0,23.0,92.64,3.84,2634.1032826261007,71.5,76.06
+italy,florence,europe,modern european,$$$$,recommended,3.0,19.0,104.77761217948718,5.0,2174.0,68.4,87.12
+france,lyon,europe,spanish,$,walk-in,0.0,43.0,31.56,3.93,2848.0,74.8,74.27
+turkey,istanbul,europe,mediterranean,$$$,recommended,1.0,27.0,76.25,4.01,2018.0,76.8,72.57
+new zealand,wellington,oceania,modern european,$$,required,1.0,21.0,67.06,4.47,4174.0,84.2,73.77
+canada,calgary,north america,steakhouse,$$,walk-in,1.0,27.0,64.19,4.41,1634.0,74.9,79.73
+united kingdom,london,europe,spanish,$$,recommended,2.0,25.502004811547714,85.45,4.63,2634.1032826261007,67.9,83.06
+france,paris,europe,spanish,$$$$,required,0.0,15.0,280.6,4.15,4240.0,85.4,66.77
+united kingdom,edinburgh,europe,french,$$,recommended,1.0,19.0,68.85,3.97,1152.0,77.9,77.12
+singapore,singapore,asia,thai,$$$$,recommended,2.0,17.0,104.77761217948718,4.44,1643.0,70.6,82.37
+argentina,buenos aires,south america,fusion,$,recommended,2.0,17.0,20.52,3.91,2788.0,72.37128285027661,78.97
+italy,florence,europe,mediterranean,$,walk-in,1.0,22.0,28.61,3.95,474.0,80.0,71.77
+germany,berlin,europe,spanish,$$,recommended,0.0,21.0,58.28,4.11,4443.0,74.5,70.12
+peru,cusco,south america,peruvian,$,walk-in,0.0,35.0,15.0,3.72,419.0,75.6,65.09
+united states,austin,north america,contemporary,$$,walk-in,0.0,13.0,67.15,4.23,2731.0,80.7,77.69
+egypt,alexandria,africa,turkish,$$,recommended,0.0,24.0,34.38,4.47,1684.0,73.5,72.67
+spain,seville,europe,french,$$,required,2.0,17.0,58.72,4.57,2278.0,68.9,72.05
+france,paris,europe,nordic,$$,recommended,1.0,38.0,71.96,3.7,1976.0,75.4,70.57
+mexico,guadalajara,north america,steakhouse,$$,required,0.0,12.0,41.3,3.98,4935.0,62.6,70.6
+singapore,singapore,asia,fusion,$,recommended,0.0,28.0,32.34,3.63,1704.0,59.1,71.03
+peru,lima,south america,peruvian,$,walk-in,0.0,23.0,17.74,4.05,1660.0,67.9,65.28
+mexico,mexico city,north america,steakhouse,$,walk-in,2.0,26.0,21.52,4.16,1205.0,63.5,72.65
+sweden,stockholm,europe,spanish,$,recommended,2.0,21.0,27.31,4.24,1786.0,79.8,94.0
+greece,thessaloniki,europe,french,$$,recommended,1.0,42.0,51.54,4.1,3809.0,70.3,75.13
+new zealand,auckland,oceania,modern european,$$$,walk-in,1.0,23.0,137.16,3.93,1598.0,81.2,78.94
+canada,toronto,north america,steakhouse,$,recommended,1.0,13.0,34.31,3.84,659.0,70.7,70.66
+sweden,stockholm,europe,contemporary,$$$$,required,2.0,51.0,104.77761217948718,4.67,6354.0,68.8,83.65
+united arab emirates,abu dhabi,asia,chinese,$$,recommended,1.0,38.0,52.39,3.61,5163.0,74.2,73.61
+france,paris,europe,french,$$$$,required,3.0,24.0,104.77761217948718,4.38,1123.0,67.5,80.18
+united states,los angeles,north america,chinese,$,walk-in,1.0,13.0,36.3,3.79,1618.0,77.6,71.75
+united states,seattle,north america,chinese,$$$$,recommended,3.0,16.0,104.77761217948718,4.33,2102.0,78.2,82.2
+mexico,mexico city,north america,steakhouse,$,walk-in,0.0,17.0,19.44,4.07,178.0,92.1,69.47
+mexico,monterrey,north america,italian,$$,walk-in,1.0,13.0,38.94,4.23,587.0,62.9,77.29
+italy,naples,europe,fusion,$$$,required,2.0,23.0,135.27,4.57,1957.0,60.2,89.67
+united states,seattle,north america,seafood,$$$,walk-in,2.0,32.0,162.25,4.49,2064.0,77.5,83.82
+denmark,copenhagen,europe,steakhouse,$$$,recommended,3.0,29.0,200.78,4.49,1088.0,83.1,85.0
+germany,cologne,europe,fusion,$$,recommended,1.0,11.0,62.76,4.31,1515.0,65.9,70.68
+united kingdom,bristol,europe,steakhouse,$,walk-in,0.0,17.0,30.99,4.03,1098.0,71.7,69.28
+turkey,bodrum,europe,nordic,$,recommended,0.0,32.0,17.41,3.52,1417.0,64.7,67.46
+argentina,buenos aires,south america,steakhouse,$$$$,required,0.0,15.0,182.4,3.69,1746.0,67.4,61.17
+australia,sydney,oceania,fusion,$,walk-in,1.0,11.0,33.03,4.3,2657.0,73.5,78.83
+india,delhi,asia,korean,$,required,1.0,25.502004811547714,16.15,4.47,4796.0,89.2,77.79
+france,paris,europe,spanish,$$$,recommended,1.0,47.0,130.74,4.48,2634.1032826261007,57.6,82.24
+egypt,cairo,africa,mediterranean,$,required,0.0,22.0,15.96,3.9,611.0,52.8,75.42943318247082
+italy,naples,europe,seafood,$$,recommended,0.0,15.0,52.31,4.16,4052.0,55.4,65.7
+japan,sapporo,asia,japanese,$$$$,recommended,3.0,13.0,104.77761217948718,4.39,1150.0,60.2,74.59
+south korea,seoul,asia,chinese,$$,recommended,2.0,18.0,73.72,4.69,1559.0,62.6,79.26
+argentina,mendoza,south america,contemporary,$,walk-in,0.0,19.0,17.72,3.74,967.0,84.4,66.34
+spain,seville,europe,fusion,$,recommended,0.0,14.0,85.41660736665845,3.72,3048.0,78.4,68.44
+egypt,alexandria,africa,contemporary,$$,recommended,1.0,26.0,34.21,4.31,1519.0,69.0,73.58
+canada,montreal,north america,vegetarian/vegan,$$$$,required,3.0,39.0,104.77761217948718,4.61,2634.1032826261007,82.3,82.86
+egypt,cairo,africa,seafood,$,walk-in,0.0,41.0,15.0,3.81,1349.0,61.4,65.76
+denmark,copenhagen,europe,nordic,$$,walk-in,0.0,23.0,67.7,3.99,1245.0,81.3,72.56
+united states,miami,north america,chinese,$$$,recommended,1.0,34.0,165.38,4.16,3525.0,77.1,67.95
+thailand,bangkok,asia,japanese,$$$,walk-in,0.0,38.0,85.53,3.8,1405.0,80.4,76.98
+peru,cusco,south america,argentinian,$$,walk-in,2.0,9.0,37.77,4.55,2767.0,63.6,81.29
+chile,santiago,south america,contemporary,$$,required,0.0,23.0,52.18,3.91,2634.1032826261007,70.5,68.07
+new zealand,wellington,oceania,seafood,$$,walk-in,0.0,43.0,62.3,4.16,569.0,60.8,68.18
+egypt,cairo,africa,contemporary,$$,required,1.0,8.0,34.75,4.53,2634.1032826261007,73.9,79.79
+united states,san francisco,north america,french,$$$,recommended,2.0,20.0,175.98,4.65,2244.0,59.9,85.33
+south korea,busan,asia,contemporary,$,walk-in,2.0,12.0,30.63,3.8,693.0,80.1,75.86
+turkey,istanbul,europe,contemporary,$$$,recommended,0.0,26.0,55.13,4.45,2628.0,76.6,70.55
+greece,thessaloniki,europe,spanish,$$$,recommended,2.0,31.0,112.26,4.38,1056.0,87.2,83.53
+turkey,izmir,europe,steakhouse,$$$$,required,2.0,38.0,208.4,4.75,6521.0,71.3,88.71
+brazil,são paulo,south america,steakhouse,$$$$,recommended,1.0,19.0,239.66,3.9,1731.0,71.4,67.7
+united states,chicago,north america,steakhouse,$$$,walk-in,0.0,28.0,151.47,3.98,4700.0,71.0,70.3
+india,bengaluru,asia,cantonese,$,walk-in,0.0,32.0,15.0,4.05,2132.0,81.7,78.2
+india,delhi,asia,japanese,$$$,recommended,0.0,16.0,68.33,4.13,1149.0,68.0,66.05
+chile,santiago,south america,argentinian,$$,recommended,1.0,10.0,58.35,4.18,2304.0,66.2,68.55
+south africa,cape town,africa,mediterranean,$$$,recommended,2.0,17.0,91.59,4.6,1043.0,62.0,78.02
+france,lyon,europe,contemporary,$$,recommended,0.0,38.0,59.71,4.11,1806.0,69.4,75.88
+japan,sapporo,asia,japanese,$$,walk-in,1.0,13.0,64.14,4.19,1324.0,73.3,76.27
+argentina,mendoza,south america,peruvian,$$,required,1.0,29.0,43.91,4.25,1466.0,74.4,72.17
+turkey,ankara,europe,mediterranean,$$$,walk-in,1.0,19.0,72.05,4.22,629.0,84.9,78.27
+spain,seville,europe,contemporary,$,recommended,0.0,33.0,31.99,3.41,3440.0,78.1,65.09
+morocco,marrakesh,africa,mediterranean,$$,walk-in,0.0,34.0,33.42,4.22,699.0,65.4,70.8
+mexico,guadalajara,north america,steakhouse,$$,recommended,2.0,15.0,42.36,4.31,1530.0,68.3,83.39
+united kingdom,edinburgh,europe,mediterranean,$$,walk-in,1.0,22.0,68.88,4.52,2065.0,68.6,78.33
+turkey,istanbul,europe,spanish,$$,walk-in,1.0,35.0,36.93,4.35,3005.0,70.3,78.78
+netherlands,rotterdam,europe,mediterranean,$,walk-in,0.0,26.0,25.62,4.28,2085.0,75.6,68.65
+germany,cologne,europe,nordic,$,walk-in,0.0,18.0,27.11,4.25,1558.0,75.8,85.4
+greece,thessaloniki,europe,spanish,$$$,walk-in,1.0,15.0,121.11,4.3,930.0,86.2,76.08
+south korea,busan,asia,japanese,$$$,recommended,2.0,25.0,119.34,4.49,1280.0,77.5,77.87
+netherlands,rotterdam,europe,italian,$$,required,1.0,33.0,65.97,4.4,4527.0,74.6,75.91
+france,bordeaux,europe,steakhouse,$,walk-in,1.0,19.0,27.46,4.56,1974.0,77.0,73.22
+japan,sapporo,asia,japanese,$$$,walk-in,0.0,20.0,126.44,3.84,3828.0,73.8,64.45
+greece,athens,europe,nordic,$$$$,walk-in,1.0,38.0,276.07,4.211734612310152,1584.0,61.2,69.45
+thailand,phuket,asia,cantonese,$$,walk-in,2.0,24.0,43.94,4.8,725.0,70.6,89.3
+germany,frankfurt,europe,french,$,required,1.0,31.0,31.33,4.39,2634.1032826261007,62.5,75.39
+mexico,mexico city,north america,contemporary,$$$,walk-in,1.0,45.0,92.71,4.23,2525.0,64.3,68.11
+united states,seattle,north america,fusion,$$,walk-in,1.0,22.0,92.05,4.27,677.0,64.5,73.92
+mexico,tulum,north america,vegetarian/vegan,$$$,walk-in,1.0,16.0,85.69,4.38,884.0,74.8,75.24
+morocco,casablanca,africa,middle eastern,$$$,required,2.0,13.0,87.44,4.5,3190.0,63.5,82.57
+mexico,monterrey,north america,italian,$$$,walk-in,0.0,8.0,79.43,4.08,1258.0,76.0,68.64
+india,goa,europe,contemporary,$$$$,recommended,3.0,17.0,187.44,4.86,829.0,69.1,81.42
+south africa,johannesburg,africa,mediterranean,$$$,walk-in,2.0,13.0,89.14,4.39,1580.0,62.3,70.14
+morocco,casablanca,africa,contemporary,$$$$,recommended,2.0,30.0,189.85,4.41,2634.1032826261007,74.3,83.55
+france,marseille,europe,seafood,$$,recommended,0.0,52.0,64.89,4.07,1566.0,80.7,78.95
+new zealand,wellington,oceania,vegetarian/vegan,$,walk-in,0.0,26.0,28.14,4.23,1079.0,56.9,70.24
+france,lyon,europe,mediterranean,$$,walk-in,0.0,20.0,53.01,3.55,890.0,85.3,78.55
+india,delhi,asia,japanese,$$,recommended,1.0,32.0,24.31,4.51,2634.1032826261007,66.7,82.79
+japan,sapporo,asia,contemporary,$$$$,walk-in,3.0,24.0,104.77761217948718,4.74,2104.0,70.3,76.05
+peru,lima,south america,seafood,$,walk-in,0.0,22.0,18.06,3.97,999.0,73.4,63.26
+argentina,mendoza,south america,contemporary,$,walk-in,0.0,13.0,85.41660736665845,4.19,843.0,61.3,66.12
+united kingdom,edinburgh,europe,spanish,$$$$,required,3.0,27.0,104.77761217948718,4.68,6170.0,84.9,83.39
+spain,seville,europe,french,$$$,recommended,2.0,29.0,163.3,4.41,2374.0,78.9,82.66
+mexico,guadalajara,north america,french,$,recommended,0.0,44.0,15.0,3.58,4953.0,57.9,61.46
+mexico,monterrey,north america,vegetarian/vegan,$$,walk-in,0.0,20.0,42.86,3.79,877.0,86.4,72.73
+thailand,bangkok,asia,seafood,$$$,recommended,1.0,8.0,63.12,4.32,5499.0,76.3,76.3
+argentina,mendoza,south america,argentinian,$$,required,0.0,31.0,38.62,3.95,2634.1032826261007,72.9,71.21
+spain,valencia,europe,steakhouse,$$$$,required,3.0,14.0,104.77761217948718,4.5,2879.0,75.5,82.55
+australia,melbourne,oceania,vegetarian/vegan,$$$,walk-in,1.0,23.0,143.66,4.38,590.0,73.2,73.48
+south korea,seoul,asia,chinese,$$$,recommended,1.0,28.0,113.8,4.5,816.0,75.7,82.57
+germany,hamburg,europe,spanish,$$,recommended,0.0,47.0,54.59,4.44,2909.0,76.7,75.76
+germany,berlin,europe,nordic,$$$$,required,3.0,16.0,104.77761217948718,5.0,3835.0,77.9,88.89
+japan,kyoto,asia,japanese,$$$$,recommended,2.0,22.0,104.77761217948718,4.75,410.0,91.7,83.26
+netherlands,rotterdam,europe,seafood,$$$$,required,2.0,18.0,104.77761217948718,4.43,3387.0,78.1,72.11
+germany,munich,europe,spanish,$$,walk-in,2.0,24.0,76.75,4.77,4058.0,73.4,80.99
+italy,florence,europe,french,$$,required,1.0,51.0,51.68,4.07,2634.1032826261007,69.1,76.06
+united states,new york,north america,vegetarian/vegan,$,recommended,0.0,19.0,26.2,4.17,2320.0,61.9,70.94
+turkey,bodrum,europe,steakhouse,$$$,walk-in,3.0,19.0,116.74,4.92,4029.0,82.2,83.08
+netherlands,the hague,europe,fusion,$$$,required,0.0,31.0,109.44,3.93,2306.0,73.3,76.6
+united states,los angeles,north america,vegetarian/vegan,$$,required,1.0,14.0,76.09,4.0,5506.0,59.9,71.96
+united arab emirates,abu dhabi,asia,chinese,$,recommended,0.0,23.0,24.48,4.02,1738.0,54.4,77.07
+united kingdom,bristol,europe,steakhouse,$$$,walk-in,0.0,24.0,143.37,4.09,1448.0,78.4,70.17
+united states,chicago,north america,seafood,$$,recommended,0.0,37.0,62.57,4.16,979.0,79.7,70.72
+united states,seattle,north america,steakhouse,$$$,recommended,1.0,16.0,178.05,3.99,2271.0,79.9,65.9
+china,guangzhou,asia,korean,$$$,recommended,0.0,17.0,113.86,4.15,1667.0,70.2,73.05
+germany,cologne,europe,italian,$,recommended,1.0,28.0,30.5,4.39,3453.0,73.7,72.05
+france,paris,europe,italian,$$$,recommended,1.0,43.0,171.43,4.62,1939.0,64.4,81.87
+spain,valencia,europe,italian,$$$$,required,2.0,28.0,268.4,4.16,2619.0,84.4,79.96
+italy,rome,europe,modern european,$$,recommended,0.0,27.0,66.24,3.74,2995.0,71.3,68.92
+japan,osaka,asia,japanese,$$,walk-in,0.0,15.0,66.79,4.43,4771.0,61.5,68.96
+turkey,istanbul,europe,mediterranean,$$$,recommended,2.0,34.0,83.31,4.61,2278.0,77.4,86.6
+morocco,marrakesh,africa,mediterranean,$$,recommended,1.0,30.0,34.18,4.14,1699.0,88.7,85.93
+united kingdom,glasgow,europe,mediterranean,$$$,recommended,2.0,21.0,171.5,4.27,1051.0,72.4,78.58
+france,paris,europe,fusion,$,recommended,0.0,25.502004811547714,23.57,3.77,2634.1032826261007,78.3,66.53
+south korea,busan,asia,seafood,$,recommended,0.0,24.0,22.7,3.58,4595.0,65.5,65.9
+argentina,mendoza,south america,steakhouse,$$$,walk-in,3.0,23.0,114.55,4.87,712.0,72.8,89.42
+new zealand,wellington,oceania,seafood,$$,walk-in,3.0,16.0,68.31,4.47,830.0,63.9,89.18
+greece,athens,europe,spanish,$$$,recommended,2.0,32.0,154.37,4.8,2516.0,81.6,83.68
+argentina,buenos aires,south america,peruvian,$$,required,0.0,17.0,41.19,3.94,5343.0,73.6,69.05
+germany,cologne,europe,fusion,$$,walk-in,0.0,30.0,50.3,3.85,796.0,88.8,72.6
+netherlands,the hague,europe,modern european,$$$,walk-in,3.0,21.0,163.38,5.0,1054.0,54.0,78.99
+france,paris,europe,nordic,$,walk-in,0.0,17.0,23.36,3.8,4596.0,69.9,57.25
+singapore,singapore,asia,japanese,$$,walk-in,1.0,25.0,88.1,4.41,887.0,54.3,70.51
+new zealand,wellington,oceania,fusion,$$$,walk-in,1.0,15.0,156.3,4.36,453.0,64.6,71.68
+japan,sapporo,asia,japanese,$$,walk-in,0.0,21.0,59.38,3.34,404.0,84.5,71.4
+netherlands,rotterdam,europe,french,$$$,recommended,0.0,32.0,126.83,4.19,2190.0,67.7,67.11
+spain,barcelona,europe,spanish,$$$,required,2.0,28.0,164.19,4.43,5084.0,85.6,80.46
+netherlands,utrecht,europe,fusion,$$$,recommended,0.0,25.502004811547714,85.41660736665845,4.24,2634.1032826261007,67.5,69.54
+mexico,guadalajara,north america,mexican,$$$,recommended,0.0,24.0,78.7,4.16,695.0,76.5,63.22
+united kingdom,manchester,europe,spanish,$$,recommended,2.0,30.0,74.93,4.22,1538.0,74.4,77.73
+spain,seville,europe,steakhouse,$,required,1.0,17.0,27.1,4.66,3022.0,68.6,81.67
+netherlands,the hague,europe,spanish,$$,required,0.0,32.0,65.17,3.97,2634.1032826261007,73.4,75.42
+australia,brisbane,oceania,modern european,$$,required,0.0,29.0,63.25,3.8,6300.0,68.2,60.68
+mexico,mexico city,north america,mexican,$$,walk-in,1.0,36.0,40.76,4.14,1515.0,65.0,78.88
+new zealand,wellington,oceania,vegetarian/vegan,$$$$,required,1.0,21.0,104.77761217948718,4.5,2771.0,64.9,84.36
+morocco,marrakesh,africa,seafood,$$$$,recommended,2.0,16.0,170.47,4.96,2293.0,57.9,89.34
+sweden,stockholm,europe,contemporary,$$$$,recommended,3.0,48.0,104.77761217948718,4.52,3688.0,65.5,85.65
+australia,melbourne,oceania,modern european,$$$,recommended,1.0,8.0,172.44,4.06,609.0,77.2,73.52
+mexico,tulum,north america,fusion,$$,recommended,0.0,52.0,39.58,4.29,4716.0,81.8,73.37
+egypt,alexandria,africa,middle eastern,$$$,walk-in,3.0,13.0,100.03,4.59,347.0,54.7,81.93
+spain,seville,europe,fusion,$,walk-in,0.0,20.0,26.12,4.2,2045.0,63.8,74.43
+germany,berlin,europe,nordic,$$$,recommended,2.0,23.0,132.07,4.43,2177.0,63.5,79.87
+france,nice,europe,contemporary,$$$,recommended,1.0,23.0,146.42,4.35,3556.0,71.1,80.02
+united states,los angeles,north america,seafood,$$$,recommended,2.0,19.0,182.75,4.52,5236.0,68.4,82.66
+australia,melbourne,oceania,modern european,$$,required,1.0,11.0,48.01,3.79,6671.0,61.2,71.1
+denmark,copenhagen,europe,fusion,$$,walk-in,2.0,16.0,65.79,4.42,1165.0,54.5,75.72
+germany,munich,europe,contemporary,$$$,walk-in,0.0,13.0,115.6,3.87,368.0,72.7,64.85
+spain,barcelona,europe,fusion,$$$,walk-in,2.0,45.0,128.14,4.54,522.0,61.1,83.03
+united kingdom,edinburgh,europe,mediterranean,$$$$,required,1.0,18.0,249.69,4.12,1505.0,64.5,75.1
+canada,montreal,north america,italian,$$$,walk-in,1.0,23.0,173.36,4.25,733.0,71.5,76.39
+united states,austin,north america,seafood,$$$$,required,2.0,31.0,104.77761217948718,4.84,3552.0,77.6,84.77
+chile,valparaíso,south america,argentinian,$$$,recommended,0.0,21.0,96.93,3.91,1687.0,64.0,73.02
+mexico,mexico city,north america,mexican,$$,recommended,0.0,20.0,30.16,4.12,3602.0,64.7,65.19
+new zealand,wellington,oceania,contemporary,$$,recommended,1.0,8.0,66.64,4.11,5237.0,62.2,67.53
+thailand,phuket,asia,korean,$$,recommended,1.0,35.0,46.51,3.99,1566.0,77.2,66.83
+france,lyon,europe,contemporary,$$$,required,1.0,25.0,148.85,4.05,5172.0,82.7,74.71
+new zealand,wellington,oceania,seafood,$$,recommended,1.0,27.0,71.97,4.3,2197.0,81.8,73.97
+india,mumbai,asia,japanese,$$$$,required,2.0,29.0,188.54,4.81,3409.0,72.4,77.46
+italy,turin,europe,italian,$$$,walk-in,3.0,25.0,113.81,4.51,1816.0,77.5,80.9
+canada,toronto,north america,vegetarian/vegan,$,recommended,0.0,22.0,85.41660736665845,3.67,3002.0,62.4,67.4
+netherlands,utrecht,europe,spanish,$$$,recommended,2.0,39.0,163.93,4.9,2722.0,76.6,80.22
+turkey,izmir,europe,seafood,$$,walk-in,2.0,53.0,39.86,4.5,2634.1032826261007,82.6,75.77
+united arab emirates,abu dhabi,asia,japanese,$$$$,required,2.0,25.0,104.77761217948718,4.57,1542.0,89.9,94.04
+australia,brisbane,oceania,modern european,$$$$,recommended,2.0,16.0,104.77761217948718,4.74,515.0,80.6,82.71
+turkey,bodrum,europe,seafood,$$,required,1.0,40.0,38.99,3.4,3026.0,71.9,67.59
+brazil,rio de janeiro,south america,steakhouse,$,recommended,0.0,29.0,19.46,3.86,1234.0,62.1,68.89
+germany,cologne,europe,seafood,$$,recommended,0.0,36.0,64.56,3.93,1453.0,90.1,66.84
+egypt,cairo,africa,fusion,$$$,required,0.0,31.0,70.39,4.27,5070.0,72.4,75.61
+greece,santorini,europe,spanish,$$,recommended,0.0,24.0,51.07,4.03,1854.0,70.5,79.42
+canada,toronto,north america,fusion,$$,recommended,1.0,29.0,71.75,4.16,1375.0,73.2,74.5
+italy,naples,europe,nordic,$$$,required,2.0,20.0,165.02,4.79,2291.0,75.2,75.47697042366107
+canada,calgary,north america,fusion,$,walk-in,0.0,15.0,23.77,4.4,665.0,73.4,66.11
+egypt,cairo,africa,contemporary,$$,required,3.0,25.0,38.03,4.96,2634.1032826261007,72.9,91.21
+japan,kyoto,asia,fusion,$,required,0.0,22.0,27.86,3.34,2047.0,63.8,57.68
+japan,osaka,asia,cantonese,$$,walk-in,0.0,20.0,63.85,3.99,795.0,63.7,69.36
+france,bordeaux,europe,nordic,$$,required,2.0,24.0,60.65,4.59,1143.0,60.7,80.91
+india,mumbai,asia,chinese,$$$$,recommended,2.0,16.0,167.21,4.41,932.0,63.6,81.96
+germany,hamburg,europe,contemporary,$$,walk-in,0.0,27.0,52.69,3.71,2140.0,75.2,73.17
+united states,new york,north america,italian,$$,recommended,0.0,26.0,66.3,4.16,1178.0,77.4,69.88
+united kingdom,bristol,europe,steakhouse,$$$$,recommended,1.0,19.0,104.77761217948718,3.62,907.0,81.7,70.78
+china,guangzhou,asia,japanese,$$$,recommended,0.0,24.0,77.86,3.57,1224.0,72.7,69.3
+australia,sydney,oceania,modern european,$$,recommended,0.0,36.0,61.58,3.54,1314.0,76.1,67.63
+japan,osaka,asia,japanese,$$$,recommended,0.0,24.0,144.05,4.06,1065.0,67.6,75.0
+australia,brisbane,oceania,fusion,$$,walk-in,0.0,35.0,51.38,4.0,1413.0,66.5,71.35
+spain,bilbao,europe,seafood,$$$,required,2.0,38.0,143.44,4.6,3586.0,81.0,84.62
+sweden,stockholm,europe,italian,$$,recommended,1.0,30.0,62.58,4.28,3348.0,67.4,79.64
+south korea,seoul,asia,chinese,$,recommended,0.0,24.0,16.21,3.86,4634.0,69.6,68.64
+argentina,mendoza,south america,seafood,$$,recommended,0.0,18.0,34.81,3.87,4515.0,56.9,68.33
+brazil,brasília,south america,steakhouse,$,walk-in,0.0,39.0,17.79,3.59,1481.0,73.1,77.35
+canada,vancouver,north america,vegetarian/vegan,$$$,required,1.0,26.0,119.24,4.24,3983.0,75.8,74.26
+argentina,buenos aires,south america,peruvian,$$$,recommended,0.0,32.0,89.74,4.04,1554.0,60.1,72.59
+united arab emirates,abu dhabi,asia,korean,$$$,walk-in,1.0,35.0,117.2,4.39,985.0,78.5,71.92
+italy,florence,europe,fusion,$$,recommended,2.0,31.0,66.97,5.0,2284.4848458430474,83.6,90.8
+brazil,brasília,south america,contemporary,$,walk-in,1.0,12.0,24.66,4.42,3438.0,72.37128285027661,76.87
+germany,frankfurt,europe,spanish,$$$$,recommended,2.0,20.0,104.77761217948718,4.77,496.0,81.5,89.2
+south korea,busan,asia,cantonese,$$,recommended,2.0,44.0,71.64,4.51,2401.0,73.1,78.97
+germany,hamburg,europe,mediterranean,$$,recommended,2.0,29.0,70.87,4.48,1854.0,79.0,84.96
+italy,florence,europe,italian,$$,walk-in,0.0,17.0,63.11,3.97,2620.0,74.8,69.5
+argentina,buenos aires,south america,peruvian,$$,recommended,1.0,33.0,46.23,4.41,3657.0,80.0,74.14
+australia,sydney,oceania,modern european,$$$,recommended,1.0,18.0,156.04,4.08,1717.0,75.3,79.29
+spain,madrid,europe,fusion,$$$$,walk-in,3.0,22.0,104.77761217948718,4.23,627.0,79.9,79.36
+netherlands,utrecht,europe,modern european,$$$,walk-in,2.0,33.0,161.82,4.32,2113.0,86.3,84.53
+germany,munich,europe,french,$$,recommended,0.0,32.0,50.95,3.79,3121.0,78.2,70.5
+turkey,ankara,europe,contemporary,$$$,required,2.0,27.0,101.67,4.58,2184.0,58.1,85.0
+canada,toronto,north america,mexican,$$,walk-in,0.0,23.0,65.8,3.91,3280.0,67.3,67.37
+south africa,johannesburg,africa,turkish,$$$,recommended,3.0,12.0,104.53,4.61,725.0,83.7,90.19
+china,guangzhou,asia,thai,$$,recommended,0.0,13.0,51.85,3.7,877.0,64.7,65.44
+china,shenzhen,asia,japanese,$$$,required,2.0,16.0,111.71,4.61,1323.0,58.1,74.42
+mexico,tulum,north america,seafood,$$$,walk-in,1.0,27.0,92.73,4.49,589.0,53.1,75.61
+australia,melbourne,oceania,vegetarian/vegan,$$$,recommended,3.0,16.0,166.95,5.0,2812.0,68.5,86.08
+germany,cologne,europe,fusion,$,walk-in,0.0,35.0,26.06,3.7,2270.0,76.6,69.36
+china,shanghai,asia,cantonese,$$$,recommended,3.0,13.0,137.26,4.79,3532.0,72.37128285027661,90.29
+united states,los angeles,north america,mexican,$$,recommended,1.0,17.0,76.58,4.12,2634.1032826261007,80.9,73.86
+south africa,cape town,africa,fusion,$$,required,0.0,38.0,32.35,4.08,2634.1032826261007,58.6,75.86
+brazil,são paulo,south america,seafood,$$,walk-in,0.0,25.502004811547714,21.24,3.67,2888.0,87.6,68.37
+australia,melbourne,oceania,vegetarian/vegan,$,walk-in,0.0,8.0,36.04,3.64,2276.0,89.3,73.28
+united kingdom,london,europe,french,$$,walk-in,2.0,14.0,86.97,3.79,1216.0,70.7,63.6
+mexico,guadalajara,north america,italian,$$,recommended,2.0,37.0,45.85,4.13,3768.0,83.3,77.91
+argentina,mendoza,south america,steakhouse,$$$,recommended,3.0,14.0,103.6,4.58,1398.0,83.9,75.45
+brazil,brasília,south america,steakhouse,$$,recommended,0.0,19.0,32.5,4.2,1165.0,63.4,74.22
+greece,athens,europe,mediterranean,$$$$,required,0.0,29.0,243.89,4.15,5429.0,81.8,72.9
+south korea,busan,asia,chinese,$$,walk-in,1.0,14.0,62.84,4.24,1535.0,73.4,78.7
+mexico,tulum,north america,seafood,$$$$,recommended,1.0,21.0,171.62,4.56,240.0,73.3,77.31
+united states,san francisco,north america,italian,$$,recommended,0.0,41.0,65.91,4.01,1519.0,85.6,75.95
+australia,perth,europe,vegetarian/vegan,$$$,walk-in,1.0,20.0,129.2,4.55,1537.0,84.4,85.55
+netherlands,the hague,europe,fusion,$$$,recommended,2.0,31.0,173.57,4.08,6419.0,76.8,76.21
+china,guangzhou,asia,japanese,$$$,walk-in,1.0,18.0,111.28,4.3,799.0,72.8,75.57
+australia,melbourne,oceania,fusion,$$,recommended,0.0,13.0,69.27,4.37,4527.0,64.1,66.35
+new zealand,auckland,oceania,contemporary,$,walk-in,0.0,34.0,32.09,3.91,634.0,72.2,71.78
+mexico,monterrey,north america,french,$$,recommended,1.0,18.0,42.43,4.73,1406.0,92.6,73.22
+italy,naples,europe,nordic,$$$,recommended,1.0,17.0,123.01,4.41,202.0,75.9,85.31
+germany,hamburg,europe,fusion,$,walk-in,1.0,20.0,29.83,4.1,1675.0,75.6,72.58
+india,goa,asia,fusion,$$$,required,2.0,19.0,86.08,4.3,4099.0,69.7,81.61
+sweden,gothenburg,europe,french,$$,recommended,1.0,19.0,43.92,4.0,2172.0,69.7,77.58
+japan,sapporo,asia,chinese,$$,required,0.0,14.0,57.65,4.11,3593.0,80.9,63.75
+australia,brisbane,oceania,modern european,$$$,walk-in,1.0,21.0,138.33,4.18,4243.0,69.7,71.92
+thailand,phuket,asia,thai,$$$,required,1.0,33.0,85.91,4.27,1592.0,72.2,78.28
+united kingdom,london,europe,contemporary,$$,required,0.0,30.0,70.63,4.0,2634.1032826261007,67.3,69.75
+singapore,singapore,asia,thai,$$$,recommended,2.0,34.0,156.32,4.59,2303.0,91.4,84.1
+egypt,alexandria,africa,contemporary,$$,required,1.0,31.0,29.71,4.71,6029.0,91.0,86.41
+china,shenzhen,asia,chinese,$$$$,walk-in,3.0,15.0,262.98,4.67,654.0,62.2,87.77
+netherlands,utrecht,europe,nordic,$$$,walk-in,1.0,37.0,185.61,4.82,412.0,74.9,78.73
+egypt,cairo,africa,contemporary,$,walk-in,1.0,15.0,15.0,4.07,1261.0,63.3,73.97
+denmark,copenhagen,europe,french,$$$,walk-in,2.0,22.0,174.87,4.62,1553.0,75.2,81.26
+united states,austin,north america,contemporary,$$,recommended,2.0,27.0,85.77,4.08,1498.0,56.6,75.47697042366107
+canada,montreal,north america,contemporary,$$$$,recommended,3.0,38.0,104.77761217948718,4.94,3032.0,72.8,84.37
+new zealand,wellington,oceania,fusion,$,walk-in,0.0,26.0,28.96,4.03,585.0,66.3,69.07
+new zealand,wellington,oceania,contemporary,$$$,recommended,0.0,12.0,130.82,4.14,2131.0,79.3,72.01
+india,goa,asia,japanese,$$,walk-in,0.0,22.0,25.35,4.21,2809.0,75.9,64.39
+turkey,bodrum,europe,steakhouse,$$$,recommended,0.0,20.0,77.84,4.13,2258.0,68.6,68.59
+japan,kyoto,asia,seafood,$$$,required,1.0,34.0,172.49,4.41,2634.1032826261007,59.9,84.65
+united kingdom,london,europe,seafood,$$$$,walk-in,3.0,26.0,104.77761217948718,4.59,673.0,71.1,81.45
+germany,cologne,europe,modern european,$$$,recommended,1.0,24.0,134.96,4.44,2932.0,59.5,65.22
+mexico,guadalajara,north america,vegetarian/vegan,$$,required,0.0,15.0,28.75,3.56,1536.0,58.3,63.85
+italy,rome,europe,spanish,$$$$,recommended,2.0,54.0,104.77761217948718,4.7,6495.0,88.8,86.89
+turkey,bodrum,europe,french,$$,recommended,2.0,41.0,42.99,4.72,3266.0,87.6,76.26
+germany,munich,europe,contemporary,$$,walk-in,2.0,16.0,64.11,4.32,354.0,68.1,75.12
+brazil,brasília,south america,steakhouse,$$$,recommended,0.0,14.0,88.97,3.72,1884.0,62.8,64.81
+germany,berlin,europe,seafood,$,recommended,0.0,15.0,25.96,4.52,2001.0,69.4,64.8
+china,beijing,asia,contemporary,$$$,walk-in,0.0,24.0,89.98,3.96,1425.0,71.0,79.81
+china,beijing,asia,japanese,$$,recommended,3.0,27.0,57.83,4.66,2463.0,73.4,86.04
+sweden,gothenburg,europe,spanish,$$,recommended,2.0,34.0,83.18,4.39,2616.0,63.8,81.12
+new zealand,wellington,oceania,modern european,$$,walk-in,0.0,23.0,56.65,4.03,2558.0,75.6,70.65
+peru,lima,south america,steakhouse,$,recommended,0.0,38.0,18.31,4.08,4209.0,57.0,85.7
+australia,melbourne,oceania,vegetarian/vegan,$,recommended,0.0,18.0,25.64,4.06,2202.0,69.1,69.98
+south korea,busan,asia,japanese,$$$,required,1.0,33.0,115.36,4.07,2634.1032826261007,64.9,77.04
+united kingdom,manchester,europe,nordic,$$$$,required,3.0,19.0,104.77761217948718,4.61,3284.0,77.3,82.63
+brazil,brasília,south america,peruvian,$$,recommended,0.0,31.0,47.15,3.75,2909.0,75.1,75.82
+new zealand,wellington,oceania,modern european,$$$$,recommended,2.0,10.0,104.77761217948718,4.75,720.0,64.6,75.24
+south korea,seoul,asia,japanese,$$,walk-in,1.0,38.0,62.19,4.06,3531.0,58.6,73.61
+mexico,mexico city,north america,french,$$,walk-in,2.0,28.0,50.09,4.48,990.0,69.1,80.23
+sweden,stockholm,europe,steakhouse,$$,walk-in,0.0,26.0,70.26,4.06,3208.0,84.9,76.49
+italy,florence,europe,spanish,$$,recommended,0.0,15.0,54.22,4.22,2413.0,81.5,71.39
+greece,santorini,europe,fusion,$$,required,1.0,38.0,49.41,3.97,5106.0,63.0,70.42
+united states,los angeles,north america,mexican,$,walk-in,0.0,39.0,29.29,3.87,442.0,57.6,69.93
+egypt,cairo,africa,middle eastern,$$,recommended,1.0,31.0,32.72,4.35,1386.0,62.8,77.17
+argentina,buenos aires,south america,contemporary,$$$,recommended,2.0,25.0,95.8,4.75,3531.0,79.6,90.71
+canada,vancouver,north america,contemporary,$$$$,recommended,3.0,26.0,104.77761217948718,4.38,1715.0,81.2,78.38
+thailand,bangkok,asia,fusion,$$$$,required,2.0,35.0,182.72,4.14,5907.0,61.3,76.81
+south africa,johannesburg,africa,seafood,$,required,0.0,22.0,17.57,3.94,6545.0,61.0,65.73
+netherlands,utrecht,europe,seafood,$$$,required,2.0,15.0,197.96,4.52,2116.0,52.7,80.99
+argentina,mendoza,south america,steakhouse,$$$,required,1.0,10.0,89.8,4.83,5390.0,74.6,82.98
+germany,cologne,europe,contemporary,$$$,walk-in,1.0,27.0,163.92,3.88,2129.0,88.2,78.72
+sweden,malmö,europe,contemporary,$,walk-in,0.0,33.0,24.19,4.09,1436.0,57.0,73.35
+france,bordeaux,europe,mediterranean,$$,recommended,0.0,46.0,59.33,3.59,3017.0,75.3,59.63
+united states,austin,europe,french,$$$,required,1.0,35.0,117.02,4.16,2387.0,78.5,72.17
+united kingdom,edinburgh,europe,modern european,$$$$,walk-in,2.0,19.0,104.77761217948718,4.24,1289.0,76.0,68.56
+italy,turin,europe,seafood,$$$,recommended,3.0,28.0,131.55,4.6,2210.0,48.3,83.66
+japan,osaka,asia,fusion,$$,recommended,0.0,33.0,33.35,3.91,2352.0,64.6,67.61
+spain,valencia,europe,mediterranean,$$,recommended,0.0,42.0,48.29,4.14,3271.0,63.5,74.41
+spain,madrid,europe,fusion,$$,walk-in,1.0,19.0,61.83,4.21,2101.0,73.9,71.18
+germany,frankfurt,europe,nordic,$,recommended,0.0,44.0,21.65,3.9,2634.1032826261007,58.7,77.52
+united kingdom,london,europe,steakhouse,$$$,required,0.0,54.0,106.17,4.07,2887.0,77.5,70.13
+germany,frankfurt,europe,spanish,$,walk-in,0.0,25.0,31.01,3.74,221.0,88.6,63.3
+thailand,phuket,asia,chinese,$,walk-in,0.0,13.0,15.0,4.02,765.0,75.2,64.84
+united states,los angeles,north america,french,$$$$,recommended,3.0,11.0,104.77761217948718,4.82,2437.0,78.3,81.66
+france,paris,europe,spanish,$,required,1.0,15.0,29.63,3.8,5705.0,76.8,71.59
+france,nice,europe,italian,$$,recommended,2.0,16.0,89.32,4.27,806.0,64.5,79.51
+morocco,casablanca,africa,middle eastern,$,recommended,1.0,26.0,18.98,4.2,4320.0,57.7,68.98
+italy,florence,europe,contemporary,$,walk-in,0.0,48.0,24.92,4.3,6003.0,74.3,72.05
+netherlands,amsterdam,europe,mediterranean,$$,walk-in,1.0,30.0,74.31,4.23,1358.0,70.5,75.71
+italy,rome,europe,french,$$$,recommended,2.0,30.0,137.38,4.17,2356.0,76.3,79.24
+germany,cologne,europe,french,$,recommended,0.0,37.0,22.39,4.3,637.0,79.9,75.42943318247082
+spain,seville,europe,spanish,$$$,recommended,3.0,27.0,124.08,4.5,830.0,64.9,76.45
+france,bordeaux,europe,steakhouse,$$,walk-in,1.0,20.0,64.86,4.32,3154.0,73.1,78.17
+brazil,rio de janeiro,south america,brazilian,$$,recommended,0.0,13.0,37.06,3.64,3006.0,60.8,63.95
+chile,santiago,south america,peruvian,$$$,required,2.0,32.0,111.03,4.21,3247.0,62.9,75.47
+china,beijing,asia,seafood,$$$,recommended,2.0,42.0,129.62,4.41,3482.0,74.8,77.82
+canada,montreal,north america,contemporary,$$$,recommended,2.0,25.0,190.46,4.23,1886.0,72.3,73.09
+mexico,monterrey,north america,french,$,recommended,1.0,20.0,18.89,4.35,1796.0,60.5,69.0
+south africa,johannesburg,africa,mediterranean,$,recommended,0.0,25.502004811547714,16.54,4.51,3192.0,62.4,69.84
+greece,athens,europe,contemporary,$$,walk-in,0.0,24.0,51.95,4.07,1254.0,62.1,69.72
+canada,calgary,north america,italian,$,recommended,0.0,19.0,31.93,3.84,3519.0,64.7,75.21
+united states,austin,north america,fusion,$,required,0.0,42.0,32.33,3.78,2634.1032826261007,73.5,71.74
+australia,brisbane,oceania,seafood,$$,recommended,0.0,12.0,67.44,3.67,2634.1032826261007,60.2,64.13
+new zealand,wellington,oceania,modern european,$,recommended,0.0,17.0,26.21,3.59,1969.0,61.5,73.74
+france,marseille,europe,modern european,$$,required,0.0,41.0,45.22,3.88,1285.0,72.3471485943775,65.04
+peru,cusco,south america,steakhouse,$,required,0.0,20.0,18.47,3.89,3251.0,57.4,68.95
+germany,hamburg,europe,steakhouse,$$$$,required,1.0,41.0,104.77761217948718,4.17,2634.1032826261007,85.4,73.82
+south korea,busan,asia,seafood,$$,walk-in,1.0,20.0,59.75,4.59,2985.0,75.7,80.15
+morocco,casablanca,africa,fusion,$$,required,0.0,38.0,38.42,3.68,5569.0,61.2,59.69
+chile,santiago,south america,fusion,$$$,required,2.0,35.0,135.45,4.46,1616.0,78.6,86.35
+united kingdom,glasgow,europe,steakhouse,$$$$,required,2.0,26.0,104.77761217948718,4.59,3644.0,70.8,77.29
+australia,perth,oceania,fusion,$,required,0.0,21.0,28.98,4.05,1565.0,92.1,70.09
+netherlands,rotterdam,europe,spanish,$$$,required,1.0,27.0,151.81,4.21,5379.0,82.4,73.08
+france,lyon,europe,spanish,$$$,recommended,3.0,33.0,201.86,4.82,2948.0,80.3,91.02
+mexico,monterrey,north america,french,$,walk-in,0.0,19.0,16.76,4.17,1625.0,77.0,74.25
+united states,seattle,north america,fusion,$$$,walk-in,1.0,18.0,229.06,4.2,923.0,72.37128285027661,73.6
+thailand,bangkok,asia,fusion,$$,walk-in,1.0,16.0,37.35,3.9,1083.0,69.4,63.26
+mexico,mexico city,north america,vegetarian/vegan,$$$$,walk-in,2.0,31.0,179.45,4.72,1278.0,75.1,81.03
+turkey,bodrum,europe,mediterranean,$$$,recommended,2.0,16.0,108.59,4.13,935.0,63.6,80.33
+netherlands,utrecht,europe,contemporary,$$$$,required,0.0,20.0,242.92,3.91,1442.0,66.6,61.44
+turkey,bodrum,europe,nordic,$$$$,required,2.0,19.0,212.37,4.49,3843.0,70.5,77.59
+egypt,alexandria,africa,seafood,$$$,walk-in,0.0,20.0,66.57,3.76,835.0,60.6,72.62
+united states,chicago,north america,fusion,$,walk-in,1.0,24.0,32.38,4.0,1492.0,64.3,76.9
+new zealand,auckland,oceania,contemporary,$$$,required,2.0,23.0,168.3,4.57,6395.0,86.2,81.55
+egypt,alexandria,africa,contemporary,$$$$,required,2.0,12.0,175.06,4.72,2284.4848458430474,84.5,83.24
+spain,barcelona,europe,seafood,$,walk-in,0.0,21.0,30.55,4.0,2064.0,81.9,65.13
+netherlands,amsterdam,europe,contemporary,$$$,recommended,3.0,28.0,189.32,4.71,733.0,85.9,89.0
+germany,berlin,europe,spanish,$,walk-in,1.0,45.0,33.66,3.53,736.0,68.2,75.54
+germany,cologne,europe,spanish,$$,recommended,1.0,37.0,58.54,4.59,1639.0,72.0,79.15
+argentina,mendoza,south america,contemporary,$$$,required,0.0,48.0,86.95,3.8,6404.0,82.5,72.65
+germany,hamburg,europe,spanish,$$,recommended,0.0,29.0,67.8,3.83,1848.0,74.8,76.43
+netherlands,amsterdam,europe,seafood,$$$,required,3.0,24.0,168.26,4.83,2634.1032826261007,59.0,85.6
+greece,athens,europe,steakhouse,$$,recommended,1.0,32.0,64.02,3.79,838.0,57.5,70.76
+south korea,busan,asia,chinese,$$,required,1.0,14.0,42.66,4.24,2634.1032826261007,81.0,67.53
+japan,sapporo,asia,cantonese,$$$,recommended,3.0,53.0,150.36,4.37,2168.0,53.3,90.98
+peru,lima,south america,brazilian,$,required,0.0,21.0,16.99,3.84,2634.1032826261007,71.6,73.81
+australia,perth,oceania,fusion,$$$,walk-in,1.0,11.0,146.2,4.26,1402.0,73.7,70.39
+france,lyon,europe,spanish,$$$,recommended,1.0,25.502004811547714,127.5,4.03,4026.0,85.8,76.19
+sweden,malmö,europe,contemporary,$$$,required,1.0,24.0,137.49,3.97,2923.0,66.9,68.83
+greece,thessaloniki,europe,steakhouse,$,recommended,0.9951923076923077,39.0,20.39,4.12,561.0,60.3,77.78
+south korea,busan,asia,cantonese,$,walk-in,0.0,38.0,26.18,4.14,1918.0,69.0,69.2
+australia,sydney,oceania,contemporary,$$,recommended,0.0,18.0,66.71,3.67,1895.0,76.7,59.29
+japan,tokyo,asia,korean,$$,walk-in,3.0,24.0,83.97,4.85,2808.0,68.6,92.28
+turkey,ankara,europe,nordic,$$,walk-in,1.0,16.0,42.7,4.17,891.0,73.1,79.27
+morocco,casablanca,africa,contemporary,$$,recommended,2.0,35.0,38.61,4.9,2871.0,59.3,86.66
+turkey,izmir,europe,seafood,$$$$,required,3.0,31.0,196.14,4.83,2040.0,63.0,86.01
+united kingdom,bristol,europe,spanish,$$,recommended,0.0,25.0,69.66,3.98,3285.0,75.1,71.67
+egypt,cairo,africa,contemporary,$$,recommended,0.0,16.0,29.17,3.79,3511.0,76.2,66.53
+peru,lima,south america,seafood,$$$,recommended,1.0,39.0,104.55,4.23,3146.0,86.7,82.07
+mexico,tulum,north america,italian,$$,recommended,0.0,22.0,44.02,4.02,1298.0,85.0,64.23
+canada,montreal,north america,steakhouse,$$$,required,0.0,25.0,146.46,3.77,2927.0,53.9,64.58
+mexico,guadalajara,north america,seafood,$$,walk-in,3.0,20.0,46.17,4.69,528.0,58.1,86.62
+united kingdom,glasgow,europe,seafood,$$,recommended,0.0,21.0,68.4,4.09,2650.0,80.6,74.48
+thailand,phuket,asia,cantonese,$$,required,2.0,21.0,36.98,4.4,3176.0,86.0,83.3
+sweden,stockholm,europe,steakhouse,$$,walk-in,0.0,20.0,63.07,4.06,3999.0,76.8,73.32
+sweden,stockholm,europe,steakhouse,$$$$,walk-in,2.0,32.0,104.77761217948718,4.53,1298.0,76.7,73.69
+spain,bilbao,europe,spanish,$$$$,required,3.0,19.0,104.77761217948718,5.0,6232.0,86.6,91.58
+netherlands,rotterdam,europe,contemporary,$$$,recommended,2.0,53.0,163.91,4.2,2634.1032826261007,62.9,71.51
+germany,hamburg,europe,italian,$$,required,0.0,42.0,63.2,4.25,2634.1032826261007,78.8,71.96
+united kingdom,edinburgh,europe,seafood,$$,recommended,0.0,34.0,51.53,3.84,4306.0,64.8,69.99
+morocco,casablanca,africa,contemporary,$$$,walk-in,0.0,39.0,83.39,3.38,1172.0,56.7,61.13
+mexico,monterrey,north america,contemporary,$$,required,0.0,11.0,39.32,4.41,2123.0,80.7,78.42
+new zealand,auckland,oceania,seafood,$$,walk-in,1.0,22.0,66.53,4.52,351.0,60.1,76.89
+turkey,istanbul,europe,seafood,$$,walk-in,0.0,41.0,35.42,3.79,795.0,70.9,69.25
+japan,tokyo,asia,seafood,$$,recommended,0.0,20.0,55.84,4.01,5247.0,60.5,73.12
+netherlands,rotterdam,europe,nordic,$$$$,required,2.0,25.0,104.77761217948718,4.6,2634.1032826261007,71.9,83.69
+egypt,cairo,africa,fusion,$$$,required,1.0,22.0,87.83,4.13,737.0,66.6,71.88
+italy,turin,europe,french,$$,required,1.0,20.0,53.01,4.95,1875.0,71.1,85.98
+united kingdom,london,europe,spanish,$$,walk-in,0.0,21.0,68.22,3.78,396.0,76.9,69.57
+united states,new york,north america,contemporary,$$$,required,1.0,15.0,183.23,4.02,2246.0,74.0,74.25
+new zealand,auckland,oceania,fusion,$$,required,1.0,12.0,71.14,4.29,5395.0,68.5,78.67
+chile,santiago,south america,seafood,$$,recommended,1.0,9.0,54.29,4.21,4279.0,72.2,76.89
+france,marseille,europe,spanish,$$$,required,0.0,29.0,119.3,4.49,2634.1032826261007,80.8,74.97
+spain,barcelona,europe,modern european,$$,recommended,1.0,17.0,70.99,4.8,675.0,92.4,82.21
+china,shenzhen,asia,korean,$$,required,1.0,24.0,48.15,4.2,3132.0,73.0,66.83
+india,goa,asia,chinese,$$$,recommended,1.0,52.0,52.68,3.97,2933.0,51.5,78.04
+italy,florence,europe,fusion,$$$$,recommended,2.0,33.0,261.35,4.55,1473.0,71.0,79.97
+germany,munich,europe,modern european,$,recommended,0.0,46.0,33.66,4.18,2983.0,47.7,70.36
+netherlands,the hague,europe,fusion,$$$$,recommended,1.0,25.502004811547714,268.28,4.25,2634.1032826261007,64.1,72.33
+morocco,casablanca,africa,contemporary,$$,required,1.0,7.0,40.54,4.32,2544.0,73.3,82.74
+france,lyon,europe,fusion,$$,required,0.0,20.0,61.22,3.88,1765.0,54.3,70.77
+spain,barcelona,europe,spanish,$$$$,required,3.0,34.0,104.77761217948718,4.62,2858.0,75.0,90.74
+united arab emirates,dubai,asia,fusion,$$,recommended,1.0,42.0,55.04,4.83,1888.0,88.4,85.44
+sweden,stockholm,europe,italian,$$$$,required,2.0,25.502004811547714,239.4,4.8,2791.0,66.1,72.88
+denmark,copenhagen,europe,spanish,$$$,required,1.0,14.0,180.0,3.84,6021.0,59.4,69.95
+mexico,guadalajara,north america,french,$$$$,required,2.0,12.0,225.6,4.16,2634.1032826261007,81.3,73.78
+italy,naples,europe,spanish,$$,walk-in,0.0,25.0,57.81,3.52,2124.0,71.2,57.14
+india,mumbai,asia,korean,$$$$,required,3.0,25.0,190.07,4.48,2634.1032826261007,91.8,82.09
+chile,valparaíso,south america,seafood,$,recommended,0.9951923076923077,20.0,26.17,4.34,2233.0,63.3,69.91
+canada,vancouver,north america,french,$$,required,1.0,29.0,58.29,4.09,1339.0,86.5,72.04
+germany,frankfurt,europe,spanish,$,walk-in,1.0,22.0,29.8,4.26,1141.0,63.8,72.92
+brazil,são paulo,south america,peruvian,$$$,recommended,2.0,28.0,100.0,4.8,784.0,60.2,86.26
+peru,cusco,south america,peruvian,$,walk-in,0.0,24.787125990910667,15.18,3.59,1229.0,81.4,62.87
+india,mumbai,asia,contemporary,$$$,required,1.0,22.0,57.41,4.16,3008.0,75.2,79.55
+japan,tokyo,asia,contemporary,$$,recommended,3.0,19.0,76.15,4.47,1769.0,68.7,91.7
+australia,brisbane,oceania,seafood,$$,required,0.0,17.0,68.99,4.43,2634.1032826261007,60.7,77.41
+germany,berlin,europe,nordic,$,required,0.0,32.0,20.79,4.18,1996.0,91.5,69.77
+united states,chicago,north america,chinese,$,recommended,1.0,22.0,32.76,3.9,2044.0,76.0,63.8
+italy,rome,europe,spanish,$$$,walk-in,2.0,19.0,119.93,3.68,2030.0,75.4,67.88
+italy,naples,europe,contemporary,$$$,required,2.0,22.0,145.15,4.27,2703.0,67.6,77.37
+netherlands,the hague,europe,spanish,$$,recommended,1.0,32.0,66.77,4.09,5100.0,62.5,71.75
+peru,cusco,south america,brazilian,$,recommended,1.0,18.0,18.27,4.41,1298.0,58.9,80.75
+turkey,istanbul,europe,italian,$$$,required,1.0,46.0,79.31,3.86,1259.0,72.7,75.35
+germany,hamburg,europe,modern european,$$$$,recommended,2.0,32.0,281.89,4.55,363.0,70.3,77.79
+peru,lima,south america,peruvian,$$$,recommended,2.0,11.0,92.17,4.71,2083.0,61.5,91.14
+greece,athens,europe,spanish,$$,recommended,1.0,39.0,49.99,3.78,4220.0,76.6,70.93
+sweden,gothenburg,europe,italian,$$$,walk-in,2.0,14.0,130.35,5.0,1259.0,73.5,87.33
+canada,calgary,north america,fusion,$,recommended,0.0,42.0,22.58,3.63,2567.0,65.7,81.25
+spain,seville,europe,french,$$$,walk-in,3.0,20.0,179.21,4.72,1248.0,72.2,86.94
+mexico,mexico city,north america,contemporary,$$,required,0.0,14.0,40.98,3.8,2577.0,65.9,69.26
+australia,perth,oceania,contemporary,$$$$,required,2.0,35.0,104.77761217948718,4.2,1341.0,76.9,85.43
+france,lyon,europe,nordic,$$,recommended,2.0,48.0,78.53,4.88,2634.1032826261007,68.5,88.33
+germany,berlin,europe,steakhouse,$$$,required,1.0,20.0,108.74,4.04,3099.0,85.9,76.28
+united kingdom,manchester,europe,steakhouse,$$,walk-in,1.0,23.0,67.83,3.95,1216.0,80.4,74.79
+peru,cusco,south america,seafood,$$,recommended,0.0,25.0,40.46,3.91,2656.0,73.6,71.06
+united kingdom,edinburgh,europe,fusion,$$$$,required,1.0,27.0,104.77761217948718,4.13,2235.0,61.4,78.64
+japan,kyoto,asia,seafood,$$,recommended,1.0,18.0,61.04,4.39,3111.0,76.5,82.25
+spain,bilbao,europe,steakhouse,$,walk-in,1.0,18.0,26.14,3.94,552.0,64.4,76.94
+china,shenzhen,asia,japanese,$,recommended,0.0,24.0,25.14,3.62,1100.0,78.5,71.54
+canada,montreal,north america,steakhouse,$$$,required,0.0,25.0,126.38,3.59,2634.1032826261007,85.6,68.1
+turkey,izmir,europe,french,$$,recommended,0.0,31.0,36.63,3.7,1871.0,80.9,69.6
+united kingdom,glasgow,europe,spanish,$,walk-in,0.0,28.0,25.45,4.06,1610.0,87.7,78.78
+united states,los angeles,north america,chinese,$$,walk-in,1.0,39.0,63.74,4.0,2427.0,89.7,75.07
+france,bordeaux,europe,italian,$$$$,recommended,1.0,20.0,104.77761217948718,4.78,1285.0,73.1,74.84
+greece,athens,europe,nordic,$$$$,walk-in,3.0,23.0,104.77761217948718,4.61,812.0,73.5,76.1
+peru,lima,south america,argentinian,$$,required,1.0,26.0,47.74,4.09,2634.1032826261007,76.2,75.72
+denmark,aarhus,europe,seafood,$$$$,walk-in,2.0,26.0,104.77761217948718,4.69,1146.0,60.4,79.47
+canada,montreal,north america,fusion,$$,required,0.0,23.0,56.9,4.06,2570.0,72.2,69.52
+united states,miami,north america,steakhouse,$$,recommended,0.0,26.0,76.38,4.1,3291.0,54.6,60.83
+turkey,ankara,europe,spanish,$$,walk-in,2.0,26.0,46.04,4.16,1694.0,83.0,78.9
+france,paris,europe,contemporary,$$$$,recommended,1.0,36.0,104.77761217948718,4.14,1532.0,73.8,70.82
+chile,santiago,south america,peruvian,$$,walk-in,1.0,9.0,56.51,3.82,3777.0,74.7,70.96
+united states,los angeles,north america,chinese,$$,walk-in,1.0,33.0,72.76,3.86,3233.0,65.9,71.2
+sweden,gothenburg,europe,seafood,$$$,recommended,2.0,25.0,165.41,4.34,2240.0,62.6,74.18
+brazil,são paulo,south america,contemporary,$$$$,recommended,1.0,17.0,214.98,4.17,997.0,87.4,82.42
+new zealand,auckland,oceania,vegetarian/vegan,$$,recommended,0.0,32.0,53.79,3.95,1210.0,73.0,71.77
+italy,rome,europe,spanish,$,recommended,0.0,25.0,25.88,3.73,2634.1032826261007,83.6,60.75
+italy,milan,europe,spanish,$$,required,2.0,54.0,78.86,4.6,3026.0,87.8,83.6
+france,lyon,europe,contemporary,$$,recommended,1.0,18.0,55.94,3.67,4101.0,70.3,77.9
+brazil,rio de janeiro,south america,argentinian,$$$,recommended,0.9951923076923077,24.0,103.7,4.26,1465.0,57.6,76.87
+spain,bilbao,europe,nordic,$$,recommended,1.0,15.0,66.27,3.9,2727.0,63.6,71.41
+canada,montreal,north america,italian,$$$$,recommended,1.0,26.0,104.77761217948718,4.26,899.0,87.5,72.29
+netherlands,amsterdam,europe,fusion,$$$,recommended,1.0,38.0,165.16,4.27,2393.0,81.6,84.99
+italy,turin,europe,mediterranean,$$$,walk-in,2.0,18.0,174.57,4.78,1135.0,84.4,91.48
+turkey,bodrum,europe,nordic,$$$,required,1.0,51.0,95.85,4.13,2152.0,62.7,77.58
+united states,new york,north america,steakhouse,$$$$,walk-in,1.0,15.0,104.77761217948718,4.78,616.0,67.3,76.8
+singapore,singapore,asia,japanese,$$,walk-in,2.0,12.0,91.89,4.7,924.0,72.4,83.57
+spain,valencia,europe,fusion,$,required,0.0,25.0,18.54,4.33,4298.0,72.2,79.49
+united states,austin,north america,vegetarian/vegan,$$,required,0.0,53.0,72.18,3.8,2634.1032826261007,61.2,70.93
+italy,florence,europe,steakhouse,$$$,recommended,1.0,19.0,127.19,4.29,1651.0,67.6,71.84
+netherlands,the hague,europe,steakhouse,$$$,recommended,0.0,21.0,151.95,3.99,921.0,81.8,73.28
+canada,toronto,north america,steakhouse,$,recommended,0.0,20.0,23.15,4.26,1650.0,62.4,71.62
+italy,milan,europe,contemporary,$$,recommended,0.0,17.0,57.32,3.75,1518.0,73.5,64.23
+china,shanghai,asia,japanese,$$,recommended,0.0,24.0,20.27,3.65,784.0,65.3,66.98
+united states,austin,north america,italian,$$,recommended,2.0,14.0,73.97,4.79,4535.0,74.8,78.72
+brazil,são paulo,south america,peruvian,$,walk-in,0.0,27.0,24.36,3.7,3546.0,53.7,65.15
+brazil,brasília,south america,steakhouse,$$,walk-in,1.0,21.0,53.12,3.95,2317.0,68.0,78.14
+chile,valparaíso,south america,brazilian,$$,walk-in,1.0,12.0,54.23,4.56,693.0,93.8,81.79
+netherlands,amsterdam,europe,mediterranean,$$,walk-in,2.0,18.0,71.12,4.46,386.0,61.7,81.14
+italy,naples,europe,fusion,$$$,recommended,1.0,27.0,141.04,4.42,1294.0,84.2,74.73
+france,turin,europe,modern european,$,recommended,1.0,19.0,25.71,4.58,1297.0,80.4,82.29
+south korea,seoul,asia,korean,$$,walk-in,0.0,26.0,59.94,4.14,3087.0,62.1,59.88
+brazil,brasília,south america,argentinian,$,walk-in,0.0,30.0,18.72,3.63,334.0,72.0,67.36
+japan,sapporo,asia,chinese,$$,required,0.0,25.0,61.01,3.81,2634.1032826261007,78.9,65.64
+argentina,mendoza,south america,fusion,$,recommended,2.0,24.0,21.94,4.46,2751.0,80.8,77.12
+france,nice,europe,french,$$$,required,1.0,31.0,139.47,4.54,1654.0,83.1,71.61
+greece,athens,europe,modern european,$$$,required,1.0,42.0,112.1,3.75,4180.0,67.6,69.24
+denmark,aarhus,europe,contemporary,$$$$,required,3.0,16.0,104.77761217948718,4.63,2076.0,67.0,79.25
+united kingdom,bristol,europe,nordic,$,recommended,0.0,30.0,33.59,4.01,2634.1032826261007,98.0,77.58
+italy,naples,europe,spanish,$$,recommended,1.0,23.0,58.79,4.31,714.0,87.1,73.84
+spain,seville,europe,modern european,$,recommended,0.0,17.0,27.21,3.86,5386.0,80.8,62.27
+united states,chicago,north america,french,$$,recommended,1.0,14.0,80.41,4.73,3410.0,91.8,78.39
+canada,vancouver,north america,steakhouse,$$,walk-in,1.0,19.0,78.11,4.1,2072.0,77.1,70.13
+italy,rome,europe,contemporary,$$,recommended,1.0,44.0,66.18,4.02,1673.0,66.4,79.8
+egypt,alexandria,africa,contemporary,$$,walk-in,2.0,12.0,39.26,4.57,2357.0,94.7,87.57
+greece,thessaloniki,europe,spanish,$$$,recommended,0.0,44.0,119.71,4.11,4420.0,84.2,71.41
+united kingdom,edinburgh,europe,spanish,$$,required,0.0,24.0,60.11,4.03,3636.0,83.6,68.4
+canada,montreal,north america,mexican,$$$,required,1.0,35.0,142.49,3.96,1538.0,74.7,79.15
+sweden,stockholm,europe,fusion,$$$,recommended,2.0,19.0,192.98,4.69,4216.0,65.9,83.47
+denmark,aarhus,europe,spanish,$$$,recommended,3.0,33.0,181.18,4.86,2634.1032826261007,73.8,88.28
+united kingdom,edinburgh,europe,fusion,$$$,recommended,1.0,27.0,183.38,4.56,2892.0,71.4,83.76
+japan,osaka,asia,chinese,$,recommended,0.0,52.0,26.48,4.24,2709.0,81.4,79.11
+turkey,izmir,europe,contemporary,$$$,recommended,2.0,21.0,80.23,4.54,3663.0,69.9,82.02
+netherlands,amsterdam,europe,steakhouse,$$$$,walk-in,3.0,22.0,104.77761217948718,4.38,4456.0,72.4,81.77
+italy,milan,europe,spanish,$$$,recommended,0.0,26.0,125.72,3.93,1291.0,80.1,67.87
+thailand,bangkok,asia,cantonese,$,walk-in,0.0,15.0,15.33,3.77,512.0,68.4,73.11
+india,bengaluru,asia,thai,$$,recommended,0.0,23.0,32.12,3.67,3280.0,89.4,80.17
+argentina,mendoza,south america,brazilian,$$$,recommended,1.0,17.0,98.65,4.31,935.0,73.6,79.19
+spain,madrid,europe,steakhouse,$,recommended,0.0,33.0,21.89,3.98,1371.0,66.1,71.11
+australia,sydney,oceania,modern european,$$,required,0.0,36.0,62.69,3.74,2634.1032826261007,84.3,76.9
+united arab emirates,abu dhabi,asia,fusion,$$$,walk-in,0.0,17.0,132.54,3.79,677.0,64.1,64.62
+new zealand,auckland,oceania,seafood,$$$,recommended,2.0,14.0,128.79,4.25,2687.0,85.2,79.86
+greece,athens,europe,spanish,$$,recommended,0.0,16.0,44.2,4.02,2006.0,74.6,68.57
+united kingdom,edinburgh,europe,italian,$$$,walk-in,2.0,19.0,166.47,4.37,1812.0,79.5,89.48
+turkey,istanbul,europe,steakhouse,$$$,recommended,3.0,17.0,110.26,4.59,2686.0,71.1,83.61
+argentina,buenos aires,south america,brazilian,$$$$,required,3.0,11.0,235.78,4.86,2634.1032826261007,64.3,89.55
+italy,rome,europe,seafood,$$,recommended,0.0,39.0,49.44,4.62,2835.0,72.9,78.65
+netherlands,rotterdam,europe,italian,$$,required,1.0,42.0,81.26,4.06,4871.0,90.7,79.91
+italy,turin,europe,spanish,$$,recommended,0.0,24.0,52.16,3.74,2783.0,68.9,76.22
+sweden,malmö,europe,nordic,$$,required,0.9951923076923077,39.0,73.83,4.25,2833.0,68.6,81.1
+brazil,rio de janeiro,south america,argentinian,$$$,recommended,2.0,29.0,93.94,3.97,4473.0,69.4,83.04
+italy,milan,europe,fusion,$$$,walk-in,0.0,22.0,130.64,4.07,1624.0,77.0,73.91
+singapore,singapore,asia,japanese,$$$,recommended,1.0,21.0,160.56,4.46,2921.0,68.2,70.98
+egypt,alexandria,africa,turkish,$$,recommended,1.0,6.0,30.72,4.5,4466.0,70.6,68.7
+united kingdom,manchester,europe,spanish,$$$,required,0.0,15.0,160.31,4.04,4364.0,64.2,73.42
+japan,tokyo,asia,japanese,$,required,1.0,32.0,33.41,4.45,5892.0,64.8,73.1
+australia,perth,oceania,modern european,$$$,required,0.9951923076923077,14.0,112.32,4.23,2634.1032826261007,80.2,71.89
+france,bordeaux,europe,nordic,$$$,required,2.0,26.0,144.36,3.97,2998.0,77.5,80.17
+greece,athens,europe,steakhouse,$$$$,required,1.0,15.0,269.86,4.4,1287.0,80.6,78.77
+france,marseille,europe,contemporary,$$$$,recommended,2.0,32.0,104.77761217948718,4.26,759.0,78.5,80.32
+new zealand,wellington,oceania,modern european,$$,required,1.0,26.0,51.94,4.4,5159.0,84.2,72.69
+france,lyon,europe,seafood,$$,recommended,2.0,13.0,70.71,4.79,3092.0,81.8,81.72
+south africa,cape town,africa,turkish,$$$,walk-in,3.0,12.0,101.37,4.82,1901.0,73.6,93.09
+spain,valencia,europe,french,$,walk-in,0.0,25.502004811547714,25.71,3.73,3161.0,63.5,73.19
+canada,vancouver,north america,mexican,$,walk-in,0.0,24.0,29.23,3.67,730.0,67.7,67.39
+united kingdom,edinburgh,europe,steakhouse,$$$,recommended,1.0,27.0,157.83,4.07,2907.0,65.6,75.42943318247082
+australia,melbourne,oceania,fusion,$$$,required,1.0,17.0,141.27,4.55,2792.0,64.2,73.15
+greece,thessaloniki,europe,steakhouse,$$,walk-in,0.0,20.0,60.52,3.52,4743.0,79.4,78.69
+india,goa,asia,fusion,$$$$,recommended,3.0,14.0,175.34,4.64,1428.0,68.7,79.16
+japan,sapporo,asia,japanese,$$,walk-in,1.0,11.0,67.93,4.38,750.0,79.2,84.47
+morocco,marrakesh,africa,mediterranean,$$,required,0.0,12.0,28.69,3.99,1769.0,70.7,68.65
+chile,valparaíso,south america,peruvian,$$,walk-in,0.0,14.0,51.9,4.0,4667.0,79.3,82.43
+south africa,cape town,africa,turkish,$$,walk-in,0.0,24.787125990910667,43.91,4.11,1525.0,61.7,78.11
+france,lyon,europe,spanish,$$$,required,1.0,17.0,166.5,3.68,3642.0,70.4,71.68
+germany,munich,europe,steakhouse,$,walk-in,1.0,32.0,37.71,4.22,757.0,76.1,77.16
+spain,barcelona,europe,seafood,$,required,0.0,28.0,22.23,4.25,2634.1032826261007,88.7,75.54
+united states,miami,north america,french,$$$,required,1.0,45.0,172.16,3.98,4842.0,60.9,79.32
+italy,rome,europe,mediterranean,$,walk-in,0.0,24.0,32.03,4.19,1637.0,73.7,75.6
+south korea,seoul,asia,fusion,$,recommended,0.0,44.0,22.55,3.91,2225.0,73.3,69.78
+sweden,malmö,europe,fusion,$$$$,recommended,2.0,19.0,104.77761217948718,4.43,1901.0,64.3,75.99
+sweden,malmö,europe,contemporary,$$,required,1.0,16.0,73.23,4.2,2987.0,76.0,71.9
+argentina,buenos aires,south america,brazilian,$$$,recommended,0.0,25.0,97.35,4.5,5370.0,64.4,66.56
+south africa,johannesburg,africa,turkish,$$$$,required,3.0,49.0,228.41,4.79,2259.0,74.5,86.42
+japan,tokyo,asia,korean,$$,recommended,0.0,15.0,68.39,4.09,3107.0,66.2,69.95
+india,goa,asia,japanese,$,recommended,0.0,19.0,15.22,4.14,1281.0,69.5,71.75
+united states,miami,north america,fusion,$$,recommended,0.0,11.0,70.23,4.24,834.0,82.6,74.75
+peru,cusco,south america,argentinian,$$$,required,0.0,18.0,76.94,3.94,2634.1032826261007,72.0,71.61
+france,nice,europe,fusion,$$,walk-in,0.0,25.502004811547714,66.16,3.76,2898.0,59.6,70.65
+greece,thessaloniki,europe,seafood,$,walk-in,0.0,34.0,25.18,3.9,3671.0,67.6,72.76
+south africa,cape town,africa,turkish,$,walk-in,0.0,26.0,21.5,3.72,1694.0,74.5,71.83
+sweden,malmö,europe,seafood,$$,walk-in,1.0,14.0,65.04,3.97,1052.0,64.8,75.06
+south africa,johannesburg,africa,turkish,$$$,required,1.0,31.0,97.97,4.55,2634.1032826261007,54.3,78.6
+netherlands,the hague,europe,fusion,$$,required,3.0,24.0,75.75,4.48,2264.0,76.7,84.52
+france,wellington,oceania,contemporary,$,walk-in,1.0,23.0,28.93,4.18,517.0,96.4,70.1
+netherlands,rotterdam,europe,spanish,$$$,required,1.0,21.0,157.82,3.87,2557.0,70.5,77.24
+united states,los angeles,north america,contemporary,$$,recommended,1.0,21.0,78.4,4.66,943.0,69.8,81.86
+netherlands,rotterdam,europe,spanish,$$,required,0.0,24.0,66.35,3.62,1615.0,66.6,67.12
+denmark,aarhus,europe,steakhouse,$$,recommended,0.0,24.0,61.38,3.78,3153.0,70.1,63.55
+canada,calgary,north america,italian,$$$,recommended,0.0,34.0,139.51,3.89,2196.0,60.2,64.05
+canada,calgary,north america,fusion,$$,walk-in,2.0,15.0,62.49,4.22,1827.0,81.5,73.53
+argentina,mendoza,south america,brazilian,$$$$,required,1.0,17.0,205.81,4.26,4254.0,73.0,71.56
+italy,turin,europe,spanish,$$,walk-in,0.0,31.0,43.72,3.84,3138.0,60.1,63.47
+south africa,johannesburg,africa,contemporary,$$,recommended,1.0,22.0,42.34,3.96,2972.0,54.6,77.91
+germany,hamburg,europe,spanish,$,walk-in,1.0,26.0,27.49,4.19,1958.0,79.7,79.86
+australia,melbourne,oceania,fusion,$$$,required,3.0,14.0,160.49,4.55,1837.0,62.5,70.94
+spain,valencia,europe,seafood,$,walk-in,0.0,15.0,27.3,3.97,1875.0,63.3,67.56
+thailand,phuket,asia,thai,$$$,recommended,1.0,23.0,87.08,4.56,729.0,65.8,81.08
+canada,vancouver,north america,vegetarian/vegan,$$,recommended,0.0,47.0,71.77,3.94,1861.0,68.0,71.01
+france,paris,europe,modern european,$$,recommended,0.0,17.0,77.75,3.98,1362.0,61.4,70.07
+thailand,bangkok,asia,contemporary,$$$,required,2.0,16.0,96.83,4.57,606.0,76.3,79.4
+mexico,tulum,north america,fusion,$$,recommended,1.0,31.0,40.72,4.05,2959.0,66.8,74.64
+france,paris,europe,nordic,$$$$,recommended,3.0,25.0,85.41660736665845,4.91,4471.0,77.5,92.28
+italy,naples,europe,italian,$,recommended,0.0,18.0,23.77,4.48,1315.0,59.6,75.24
+spain,bilbao,europe,spanish,$$$$,required,3.0,53.0,281.38,4.53,3093.0,82.2,85.23
+spain,seville,europe,modern european,$$$,recommended,0.0,18.0,109.02,4.01,653.0,70.8,69.8
+thailand,phuket,asia,fusion,$$$,required,2.0,24.0,92.82,4.47,3867.0,98.0,80.37
+spain,valencia,europe,contemporary,$$$,recommended,2.0,17.0,168.41,4.27,2634.1032826261007,82.5,78.12
+united states,new york,north america,mexican,$$,walk-in,1.0,29.0,66.06,4.1,1470.0,81.6,79.22
+chile,valparaíso,south america,fusion,$,walk-in,0.0,26.0,23.8,3.77,762.0,58.5,71.62
+argentina,buenos aires,south america,brazilian,$$$,recommended,1.0,34.0,97.96,4.34,2634.1032826261007,62.9,75.55
+france,nice,europe,nordic,$,recommended,0.0,28.0,22.82,4.32,404.0,78.4,77.45
+south korea,busan,asia,japanese,$,recommended,0.0,17.0,21.52,4.02,2634.1032826261007,77.8,66.74
+china,shanghai,asia,contemporary,$,walk-in,1.0,45.0,21.95,4.34,2384.0,74.1,75.53
+brazil,rio de janeiro,south america,argentinian,$$$,required,2.0,20.0,117.65,4.36,1561.0,74.8,75.82
+united kingdom,bristol,europe,spanish,$$$$,recommended,2.0,40.0,104.77761217948718,4.03,2085.0,72.5,74.65
+canada,toronto,north america,vegetarian/vegan,$,recommended,1.0,24.0,32.25,4.27,1317.0,82.9,87.0
+china,guangzhou,asia,seafood,$$$$,required,1.0,28.0,242.91,4.27,2492.0,66.3,76.58
+united kingdom,bristol,europe,modern european,$$$,recommended,1.0,50.0,201.07,4.4,2634.1032826261007,77.1,72.65
+singapore,singapore,asia,japanese,$$$$,recommended,2.0,17.0,104.77761217948718,4.75,2438.0,68.5,82.02
+united kingdom,manchester,europe,seafood,$$$,walk-in,0.0,25.502004811547714,120.88,4.22,5903.0,89.8,71.13
+turkey,istanbul,europe,steakhouse,$$,walk-in,1.0,40.0,39.66,4.65,1132.0,68.9,86.43
+china,guangzhou,asia,cantonese,$$$,required,0.0,19.0,83.66,3.68,1720.0,77.8,70.99
+greece,thessaloniki,europe,steakhouse,$$,recommended,0.0,45.0,51.07,3.53,3599.0,65.1,70.62
+new zealand,wellington,oceania,seafood,$$$,recommended,1.0,12.0,128.47,3.75,410.0,67.8,83.75
+japan,sapporo,asia,cantonese,$$,recommended,3.0,16.0,68.16,4.38,2090.0,74.9,85.37
+turkey,izmir,europe,seafood,$,walk-in,0.0,12.0,18.3,3.92,3106.0,75.6,70.54
+denmark,copenhagen,europe,seafood,$$,recommended,0.0,43.0,64.67,3.8,1538.0,82.5,69.17
+new zealand,auckland,oceania,fusion,$$$,walk-in,3.0,36.0,151.86,4.66,1644.0,72.5,80.63
+south korea,seoul,asia,korean,$$,required,0.0,20.0,66.2,4.35,734.0,84.6,76.12
+spain,valencia,europe,italian,$$,walk-in,1.0,29.0,62.55,4.41,1902.0,74.0,75.17
+argentina,buenos aires,south america,fusion,$$,recommended,1.0,18.0,38.63,4.33,4137.0,76.7,70.14
+australia,sydney,oceania,modern european,$,recommended,0.0,33.0,27.77,3.47,681.0,83.5,68.76
+netherlands,rotterdam,europe,nordic,$,recommended,0.0,38.0,29.67,3.83,1545.0,72.0,65.14
+united kingdom,glasgow,europe,seafood,$$$,required,0.0,24.0,144.83,3.81,2876.0,57.9,67.92
+japan,buenos aires,asia,cantonese,$$$$,recommended,3.0,18.0,104.77761217948718,4.75,2558.0,82.7,85.34
+spain,barcelona,europe,steakhouse,$$$,required,2.0,18.0,151.5,4.76,1993.0,75.6,84.1
+south korea,seoul,asia,thai,$$$,required,2.0,25.0,156.41,4.86,4397.0,71.3,84.02
+denmark,aarhus,europe,nordic,$$,walk-in,2.0,19.0,74.57,4.24,2642.0,79.4,83.51
+argentina,buenos aires,south america,contemporary,$,required,0.0,23.0,18.9,3.74,4792.0,67.2,67.26
+germany,hamburg,europe,spanish,$$$,recommended,2.0,38.0,121.56,4.67,2634.1032826261007,65.4,85.57
+france,nice,europe,nordic,$$,walk-in,0.0,25.0,73.21,3.95,1064.0,62.2,66.1
+mexico,tulum,north america,french,$$$,required,2.0,19.0,80.12,4.05,5109.0,74.0,79.34
+argentina,buenos aires,south america,seafood,$$$,required,3.0,15.0,110.85,4.83,3116.0,75.8,81.92
+turkey,izmir,europe,spanish,$$$,walk-in,1.0,30.0,85.68,4.55,3024.0,73.7,87.01
+india,goa,asia,cantonese,$,recommended,2.0,25.502004811547714,15.0,4.1,2634.1032826261007,79.2,84.19
+france,lyon,europe,seafood,$$$,recommended,1.0,19.0,112.52,4.26,3131.0,79.6,71.54
+mexico,guadalajara,north america,seafood,$$$$,walk-in,2.0,11.0,223.04,4.48,787.0,64.8,89.43
+france,nice,europe,steakhouse,$,walk-in,0.0,24.787125990910667,28.79,3.7,2634.0,62.1,68.01
+turkey,ankara,europe,steakhouse,$$,walk-in,0.0,15.0,33.31,4.05,2549.0,84.6,73.12
+netherlands,utrecht,europe,steakhouse,$$$,recommended,0.0,33.0,150.16,3.63,1746.0,66.4,70.4
+brazil,brasília,south america,seafood,$$$,recommended,2.0,15.0,108.44,4.98,4851.0,60.5,86.44
+canada,calgary,north america,chinese,$$,required,0.0,29.0,55.17,4.1,6593.0,75.5,72.2
+china,shanghai,asia,japanese,$$,recommended,0.0,15.0,43.41,4.1,2349.0,69.3,69.96
+italy,naples,europe,steakhouse,$$$,walk-in,0.0,18.0,121.89,4.44,1107.0,98.0,79.16
+argentina,buenos aires,south america,brazilian,$$,walk-in,1.0,38.0,45.74,3.92,3517.0,69.0,70.57
+united kingdom,edinburgh,europe,contemporary,$$$$,required,2.0,46.0,104.77761217948718,4.23,3217.0,66.5,76.27
+italy,rome,europe,modern european,$$,recommended,0.0,25.502004811547714,61.7,3.49,1985.0,56.2,58.93
+south africa,johannesburg,africa,middle eastern,$$$,required,2.0,7.0,99.33,4.56,2855.0,60.3,76.43
+turkey,bodrum,europe,steakhouse,$$$,recommended,0.0,46.0,70.57,4.0,1236.0,70.0,80.33
+morocco,marrakesh,africa,mediterranean,$$,required,1.0,25.0,39.39,4.28,1719.0,79.9,85.07
+australia,perth,oceania,modern european,$$,recommended,0.0,23.0,67.17,3.92,2520.0,69.6,72.29
+brazil,são paulo,south america,peruvian,$$,recommended,1.0,32.0,44.52,3.64,1614.0,59.7,72.22
+germany,frankfurt,europe,steakhouse,$$,required,0.0,23.0,61.41,4.08,1186.0,56.0,67.44
+netherlands,the hague,europe,fusion,$$,walk-in,0.0,29.0,63.48,4.23,1296.0,81.7,74.85
+mexico,monterrey,north america,mexican,$,recommended,0.0,19.0,19.01,3.75,2797.0,63.0,64.24
+japan,osaka,asia,seafood,$$,walk-in,0.0,36.0,59.87,3.76,632.0,66.7,68.95
+canada,calgary,north america,seafood,$$$,recommended,2.0,19.0,132.33,4.58,1180.0,62.6,80.23
+united states,seattle,north america,french,$,walk-in,1.0,23.0,39.64,4.09,986.0,62.5,67.62
+new zealand,auckland,oceania,modern european,$,recommended,0.0,45.0,27.88,3.78,5482.0,84.1,66.95
+australia,brisbane,oceania,vegetarian/vegan,$$$$,walk-in,2.0,33.0,104.77761217948718,4.28,1036.0,76.9,77.56
+mexico,mexico city,north america,contemporary,$$,recommended,1.0,12.0,42.2,4.32,1693.0,51.0,72.82
+brazil,rio de janeiro,south america,seafood,$$,walk-in,0.0,29.0,38.7,4.38,1688.0,53.6,70.21
+greece,thessaloniki,europe,seafood,$,required,0.0,18.0,23.71,3.75,845.0,72.3,70.56
+greece,santorini,europe,fusion,$$$,required,3.0,32.0,145.34,4.75,3501.0,68.8,89.69
+south korea,seoul,asia,japanese,$$$,walk-in,0.9951923076923077,22.0,167.68,4.43,3312.0,92.5,78.18
+france,bordeaux,europe,contemporary,$$$,recommended,3.0,25.502004811547714,170.7,4.54,4638.0,85.7,82.19
+australia,melbourne,oceania,vegetarian/vegan,$$,recommended,0.0,20.0,60.84,3.9,1444.0,82.9,72.85
+united states,chicago,north america,contemporary,$$$$,walk-in,2.0,10.0,104.77761217948718,4.11,1355.0,67.3,76.92
+south korea,busan,asia,chinese,$$$,recommended,1.0,20.0,158.65,4.34,1146.0,68.6,76.64
+denmark,copenhagen,europe,spanish,$$,recommended,1.0,29.0,72.57,4.55,3190.0,76.5,80.26
+spain,seville,europe,spanish,$,recommended,2.0,35.0,25.56,4.6,3733.0,74.5,94.2
+canada,montreal,north america,italian,$$$,walk-in,2.0,14.0,151.08,4.46,1031.0,90.9,84.11
+denmark,copenhagen,europe,modern european,$$$,walk-in,0.0,47.0,145.09,3.84,1808.0,79.8,71.16
+peru,lima,south america,fusion,$$,walk-in,0.0,23.0,33.36,3.7,1149.0,74.8,74.73
+egypt,cairo,africa,middle eastern,$$,recommended,0.0,24.0,34.71,4.36,4985.0,66.8,71.46
+germany,frankfurt,europe,spanish,$$$,required,1.0,33.0,153.91,3.96,3055.0,81.6,74.96
+turkey,ankara,europe,mediterranean,$$,walk-in,0.0,25.502004811547714,36.76,3.76,2274.0,64.7,69.55
+south africa,johannesburg,africa,fusion,$$,required,0.0,30.0,40.46,3.72,3451.0,69.5,66.79
+india,goa,asia,korean,$$$,required,0.0,23.0,66.74,4.18,1899.0,71.2,76.97
+spain,barcelona,europe,mediterranean,$$$,recommended,0.0,24.0,147.6,4.06,4200.0,81.1,71.76
+china,shenzhen,asia,japanese,$$,required,2.0,16.0,46.75,4.08,2181.0,70.1,82.23
+united states,miami,north america,italian,$$$,recommended,3.0,11.0,211.6,4.38,747.0,69.7,81.8
+egypt,cairo,africa,mediterranean,$$$,required,0.0,46.0,49.5,3.7,5328.0,58.2,62.78
+france,nice,europe,fusion,$$,recommended,0.0,32.0,59.06,3.7,1145.0,71.6,61.4
+united states,chicago,north america,mexican,$$$,required,0.0,12.0,140.15,3.98,2895.0,58.8,73.32
+canada,calgary,north america,seafood,$$$,recommended,0.0,10.0,93.12,3.71,4572.0,63.6,66.97
+netherlands,amsterdam,europe,french,$$$,walk-in,3.0,29.0,174.57,4.43,1351.0,69.8,83.12
+thailand,bangkok,asia,japanese,$$,recommended,0.0,24.0,29.86,3.86,792.0,66.4,77.47
+germany,frankfurt,europe,modern european,$$$,required,1.0,22.0,130.9,4.24,2455.0,84.2,79.64
+peru,lima,south america,argentinian,$,recommended,0.0,14.0,16.8,3.94,1065.0,64.1,67.29
+netherlands,rotterdam,europe,contemporary,$,walk-in,0.0,22.0,32.47,4.12,1439.0,74.1,69.92
+italy,florence,europe,spanish,$,walk-in,0.0,22.0,25.66,3.76,3797.0,76.5,66.92
+spain,madrid,europe,modern european,$$$,walk-in,1.0,38.0,130.08,4.57,2129.0,88.2,78.46
+united arab emirates,dubai,asia,japanese,$,walk-in,0.0,17.0,20.14,4.23,1014.0,75.1,70.05
+mexico,mexico city,north america,fusion,$$$$,walk-in,2.0,26.0,242.81,4.43,1424.0,75.9,82.92
+united arab emirates,dubai,asia,fusion,$$,recommended,0.0,24.0,56.14,3.98,2553.0,69.6,75.42
+brazil,rio de janeiro,south america,peruvian,$$$,required,3.0,17.0,102.68,4.78,2035.0,67.2,94.42
+italy,rome,europe,mediterranean,$$$$,recommended,2.0,23.0,104.77761217948718,4.23,3044.0,83.1,86.77
+netherlands,amsterdam,europe,italian,$$$,recommended,2.0,28.0,117.84,4.68,1688.0,70.1,86.56
+netherlands,amsterdam,europe,spanish,$$,recommended,2.0,16.0,75.86,4.84,1761.0,73.1,80.99
+spain,valencia,europe,italian,$$,required,0.0,20.0,56.22,3.87,4133.0,81.5,62.76
+denmark,aarhus,europe,spanish,$$$$,required,3.0,23.0,104.77761217948718,4.44,1736.0,95.2,82.83
+peru,lima,south america,argentinian,$,recommended,0.0,23.0,16.87,4.25,2262.0,73.4,69.5
+canada,toronto,north america,contemporary,$,required,0.0,20.0,26.38,3.94,5860.0,84.7,74.58
+brazil,brasília,south america,contemporary,$,recommended,1.0,15.0,18.27,3.93,3558.0,78.3,80.93
+france,marseille,europe,fusion,$$,required,0.0,32.0,54.91,3.8,2634.1032826261007,80.3,65.56
+germany,cologne,europe,spanish,$$,walk-in,2.0,25.502004811547714,66.16,4.25,1225.0,93.0,78.93
+united states,chicago,north america,vegetarian/vegan,$$,walk-in,0.0,16.0,64.24,3.88,2503.0,68.8,79.36
+germany,cologne,europe,nordic,$,recommended,1.0,31.0,29.53,4.36,1731.0,62.9,80.06
+canada,montreal,north america,fusion,$,walk-in,1.0,11.0,27.65,4.38,716.0,66.9,72.42
+united kingdom,bristol,europe,french,$,walk-in,1.0,38.0,34.72,3.9,4678.0,74.8,78.32
+china,shanghai,asia,japanese,$,recommended,0.0,26.0,21.53,4.12,1685.0,90.8,67.91
+australia,melbourne,oceania,fusion,$$$,recommended,0.0,25.502004811547714,121.63,3.86,2634.1032826261007,83.5,75.17
+united states,seattle,north america,french,$$,recommended,1.0,23.0,67.1,4.44,3731.0,64.7,83.47
+brazil,rio de janeiro,south america,argentinian,$$$,recommended,2.0,38.0,90.0,4.62,3384.0,75.6,87.72
+united states,new york,north america,mexican,$$$,recommended,3.0,33.0,188.3,4.72,3409.0,68.8,85.73
+united kingdom,bristol,europe,mediterranean,$$,walk-in,0.0,38.0,58.52,3.6,3253.0,68.4,73.89
+argentina,buenos aires,south america,fusion,$$$$,walk-in,1.0,24.787125990910667,208.45,4.4,2660.0,60.0,73.1
+china,beijing,asia,contemporary,$$,walk-in,0.0,27.0,39.85,4.21,4171.0,62.0,72.86
+france,lyon,europe,mediterranean,$$,recommended,0.0,29.0,67.01,4.03,1270.0,74.7,68.79
+germany,cologne,europe,spanish,$$,recommended,0.0,27.0,78.05,3.78,1291.0,85.5,70.55
+united states,austin,north america,fusion,$$$,recommended,1.0,19.0,172.36,4.4,2940.0,79.3,75.38
+mexico,mexico city,north america,seafood,$,walk-in,0.0,17.0,16.43,3.68,534.0,88.4,69.04
+denmark,aarhus,europe,contemporary,$,required,0.0,40.0,36.19,4.18,2634.1032826261007,75.5,70.81
+new zealand,wellington,oceania,vegetarian/vegan,$$$,walk-in,0.0,33.0,143.75,3.9,1517.0,80.5,68.73
+germany,hamburg,europe,fusion,$$$$,walk-in,3.0,15.0,104.77761217948718,4.35,1673.0,68.6,82.36
+france,paris,europe,steakhouse,$$,recommended,0.0,31.0,77.51,3.83,1463.0,73.9,66.02
+new zealand,auckland,oceania,fusion,$$,walk-in,0.0,29.0,63.85,4.34,644.0,65.1,73.29
+brazil,brasília,south america,peruvian,$$$,recommended,1.0,24.0,94.73,4.03,2171.0,86.1,76.53
+france,paris,europe,nordic,$$,walk-in,0.0,23.0,53.52,3.87,4499.0,68.5,64.3
+spain,valencia,europe,fusion,$,recommended,1.0,29.0,26.07,3.94,694.0,84.3,76.97
+peru,cusco,south america,peruvian,$$$$,recommended,2.0,45.0,245.95,4.59,2443.0,69.4,78.71
+sweden,stockholm,europe,seafood,$,recommended,0.0,36.0,29.01,4.24,2690.0,86.9,73.9
+netherlands,utrecht,europe,fusion,$$,required,2.0,16.0,65.49,4.36,6679.0,78.1,82.72
+germany,cologne,europe,spanish,$$,recommended,0.0,24.0,58.07,3.95,2600.0,69.3,65.5
+japan,kyoto,asia,thai,$$,recommended,0.0,42.0,61.9,3.66,3891.0,54.2,72.94
+new zealand,wellington,oceania,seafood,$$$,recommended,1.0,13.0,159.56,3.88,1105.0,82.8,71.04
+brazil,buenos aires,south america,fusion,$$$,recommended,1.0,14.0,99.6,4.3,2271.0,72.1,78.28
+new zealand,auckland,oceania,modern european,$$$,recommended,1.0,27.0,142.2,4.28,1954.0,88.8,80.15
+united arab emirates,abu dhabi,asia,japanese,$$,recommended,0.0,13.0,50.79,4.19,1620.0,73.4,63.55
+india,mumbai,asia,korean,$$,recommended,0.0,14.0,31.41,4.06,1318.0,76.7,73.7
+spain,bilbao,europe,modern european,$$$,required,1.0,19.0,136.76,3.84,2634.1032826261007,74.6,67.36
+south africa,johannesburg,africa,turkish,$$$,recommended,0.0,21.0,72.92,4.13,2278.0,77.6,76.7
+united states,los angeles,north america,chinese,$$,walk-in,0.0,14.0,71.09,4.21,2207.0,67.8,73.7
+spain,valencia,europe,spanish,$$$,walk-in,2.0,33.0,126.48,4.73,929.0,67.1,88.67
+denmark,copenhagen,europe,spanish,$$$,recommended,1.0,23.0,147.26,4.12,1328.0,71.4,69.87
+chile,santiago,south america,seafood,$$$,recommended,1.0,21.0,111.83,4.59,3119.0,71.0,83.03
+united states,austin,north america,vegetarian/vegan,$$$,walk-in,0.0,28.0,146.64,4.46,889.0,69.5,71.25
+chile,santiago,south america,brazilian,$$,walk-in,0.0,31.0,50.3,3.96,950.0,67.5,74.29
+japan,tokyo,asia,japanese,$$,required,0.0,33.0,65.47,3.67,4034.0,80.1,59.78
+australia,perth,oceania,seafood,$$,walk-in,0.0,34.0,66.31,4.05,479.0,65.5,71.61
+india,delhi,asia,korean,$,walk-in,0.0,12.0,15.0,3.88,212.0,59.3,66.65
+india,bengaluru,asia,cantonese,$$,recommended,0.0,24.787125990910667,27.05,3.56,5235.0,78.1,67.52
+egypt,alexandria,africa,mediterranean,$$$,recommended,3.0,24.0,94.62,5.0,3345.0,70.7,83.83
+united kingdom,edinburgh,europe,spanish,$$,recommended,2.0,17.0,67.89,4.86,954.0,75.8,80.76
+argentina,buenos aires,south america,steakhouse,$$$,recommended,2.0,23.0,82.51,4.63,496.0,61.9,78.6
+thailand,phuket,asia,cantonese,$$,recommended,0.0,34.0,35.94,3.94,4437.0,76.8,74.83
+germany,cologne,europe,steakhouse,$$,recommended,0.0,29.0,63.62,4.04,2634.1032826261007,78.7,72.12
+japan,sapporo,asia,fusion,$$,walk-in,2.0,30.0,72.23,4.04,1579.0,55.1,81.39
+australia,melbourne,oceania,fusion,$$$$,recommended,1.0,29.0,104.77761217948718,4.211734612310152,2427.0,58.3,76.66
+germany,munich,europe,italian,$$,recommended,0.0,27.0,65.06,3.96,4070.0,67.1,80.04
+spain,valencia,europe,spanish,$$,walk-in,0.0,33.0,59.34,4.23,925.0,85.9,73.48
+united arab emirates,dubai,asia,fusion,$$,walk-in,1.0,18.0,52.41,4.61,946.0,82.1,80.56
+united states,san francisco,north america,contemporary,$$$,walk-in,2.0,21.0,207.73,4.12,859.0,58.7,79.41
+sweden,malmö,europe,french,$$$$,required,3.0,37.0,104.77761217948718,4.4,1633.0,79.9,88.28
+canada,montreal,north america,mexican,$$$,required,2.0,21.0,151.28,4.4,3345.0,71.9,72.3
+chile,santiago,south america,brazilian,$$$$,required,3.0,22.0,104.77761217948718,4.44,1650.0,79.5,80.45
+united kingdom,edinburgh,europe,seafood,$$$,recommended,1.0,15.0,157.8,3.97,1744.0,62.8,70.2
+egypt,cairo,africa,seafood,$$$$,recommended,2.0,6.0,139.88,4.29,1113.0,56.2,71.57
+india,mumbai,asia,chinese,$$$$,required,1.0,30.0,177.42,3.79,6518.0,84.9,73.55
+italy,turin,europe,fusion,$$,walk-in,1.0,18.0,45.69,4.27,730.0,82.3,69.38
+netherlands,amsterdam,europe,spanish,$$$$,recommended,2.0,43.0,104.77761217948718,4.48,744.0,59.3,72.97
+united states,los angeles,north america,mexican,$,walk-in,0.0,41.0,35.59,4.39,1207.0,66.6,73.94
+denmark,aarhus,europe,contemporary,$$$,required,1.0,17.0,164.21,4.89,2854.0,79.3,84.99
+argentina,buenos aires,south america,brazilian,$$$,walk-in,2.0,9.0,116.51,4.74,1273.0,62.6,80.66
+china,buenos aires,asia,seafood,$$$,required,2.0,21.0,115.92,4.65,1735.0,70.0,82.57
+united kingdom,manchester,europe,spanish,$$$,walk-in,2.0,47.0,147.55,4.92,763.0,75.9,87.5
+japan,sapporo,asia,contemporary,$$$,recommended,1.0,14.0,143.69,4.11,1040.0,66.0,72.98
+france,nice,europe,contemporary,$$,walk-in,0.0,42.0,69.09,4.02,2765.0,85.1,72.02
+morocco,marrakesh,africa,fusion,$$,required,0.0,11.0,36.87,3.98,2936.0,72.37128285027661,68.7
+japan,tokyo,asia,japanese,$$$,required,1.0,37.0,144.83,4.4,881.0,74.2,75.91
+united states,austin,north america,chinese,$$,walk-in,1.0,19.0,89.4,4.0,1131.0,70.4,68.33
+turkey,ankara,europe,italian,$$$,recommended,1.0,33.0,65.68,4.12,4146.0,53.4,71.07
+peru,lima,south america,contemporary,$$$$,walk-in,3.0,9.0,231.06,4.51,634.0,73.8,88.25
+spain,barcelona,europe,mediterranean,$,walk-in,0.0,22.0,26.64,3.36,2634.1032826261007,82.0,67.48
+south africa,johannesburg,africa,middle eastern,$,walk-in,1.0,28.0,19.36,4.27,669.0,67.7,86.18
+united kingdom,london,europe,steakhouse,$$,recommended,1.0,27.0,79.06,3.9,2756.0,96.9,73.68
+united kingdom,manchester,europe,seafood,$$$,recommended,1.0,22.0,166.73,4.27,1608.0,85.2,79.99
+canada,calgary,north america,mexican,$$,recommended,0.0,31.0,66.09,4.68,805.0,72.37128285027661,77.1
+denmark,copenhagen,europe,steakhouse,$$,walk-in,2.0,20.0,64.89,3.93,463.0,75.8,76.75
+denmark,aarhus,europe,steakhouse,$,recommended,0.0,20.0,33.76,4.09,1699.0,71.2,71.7
+united kingdom,bristol,europe,italian,$$$,walk-in,0.0,19.0,134.92,3.59,474.0,61.5,66.88
+denmark,copenhagen,europe,seafood,$,walk-in,0.0,16.0,26.75,3.78,3067.0,84.4,67.32
+germany,hamburg,europe,fusion,$,walk-in,1.0,24.0,23.85,3.92,2338.0,74.5,71.95
+japan,osaka,asia,japanese,$$,recommended,1.0,23.0,84.53,4.59,4056.0,49.7,76.74
+turkey,ankara,europe,mediterranean,$$$,walk-in,1.0,21.0,96.41,3.97,475.0,98.0,76.52
+spain,bilbao,europe,spanish,$$$,recommended,1.0,15.0,131.58,4.25,1460.0,78.5,68.28
+turkey,bodrum,europe,mediterranean,$$$$,required,1.0,31.0,188.69,4.53,1049.0,75.4,69.02
+china,beijing,asia,japanese,$,walk-in,0.0,16.0,18.4,4.02,1718.0,79.0,75.1
+new zealand,auckland,oceania,vegetarian/vegan,$,walk-in,1.0,19.0,32.59,4.38,2655.0,70.2,79.48
+greece,santorini,europe,contemporary,$,recommended,0.0,15.0,26.48,3.99,1231.0,85.9,66.41
+chile,valparaíso,south america,brazilian,$,required,0.0,24.0,23.3,3.96,5474.0,85.1,75.67
+spain,valencia,europe,spanish,$$,required,1.0,49.0,63.3,4.78,6201.0,70.7,82.94
+japan,buenos aires,asia,contemporary,$,recommended,0.0,18.0,31.49,3.69,2284.4848458430474,74.8,65.72
+germany,hamburg,europe,modern european,$$$,walk-in,2.0,15.0,136.57,4.48,2391.0,70.7,76.39
+brazil,são paulo,south america,contemporary,$$$,recommended,2.0,35.0,112.77,3.83,1695.0,60.8,72.3
+france,bordeaux,europe,steakhouse,$$,walk-in,1.0,20.0,64.86,4.32,3154.0,73.1,78.17
+netherlands,the hague,europe,fusion,$$,required,3.0,24.0,75.75,4.48,2264.0,76.7,84.52
+canada,calgary,north america,fusion,$,walk-in,0.0,15.0,23.77,4.4,665.0,73.4,66.11
+morocco,marrakesh,africa,mediterranean,$$,required,1.0,25.0,39.39,4.28,1719.0,79.9,85.07
+united kingdom,edinburgh,europe,seafood,$$$,recommended,1.0,15.0,157.8,3.97,1744.0,62.8,70.2
